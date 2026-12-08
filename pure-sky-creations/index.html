@@ -558,6 +558,8 @@
     border: 1px solid var(--line); background: #000;
   }
   .cb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+  .noel-grid{display:flex;flex-direction:column;gap:12px;margin-top:22px}.noel-row{display:flex;gap:12px}.noel-row figure{margin:0;flex:var(--ar) 1 0;min-width:0}.noel-row img{display:block;width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover;border:1px solid var(--line);background:var(--paper);transition:border-color .25s ease,filter .25s ease}.noel-row img:hover{border-color:var(--gold);filter:brightness(1.04)}
+  @media (max-width: 680px){.noel-grid,.noel-row{gap:8px}}
   .cb-grid figure{margin:0;position:relative}
   .cb-grid img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--line);background:var(--paper);transition:border-color .25s ease,filter .25s ease}
   .cb-grid img:hover{border-color:var(--gold);filter:brightness(1.04)}
@@ -857,6 +859,7 @@
     transition: transform .5s cubic-bezier(.2,.7,.3,1);
   }
   .piece-card:hover .piece-mat img { transform: scale(1.03); }
+  .piece-mat--wide img { object-fit: contain; }
   .piece-thumbs{display:flex;gap:8px;margin-top:8px}.piece-thumbs button{flex:1;padding:0;border:1px solid var(--line);background:var(--paper);cursor:pointer;aspect-ratio:1;overflow:hidden;opacity:.7;transition:opacity .2s ease,border-color .2s ease}.piece-thumbs button:hover{opacity:1}.piece-thumbs button.is-on{opacity:1;border-color:var(--gold)}.piece-thumbs img{display:block;width:100%;height:100%;object-fit:cover}
   .piece-body { padding: 16px 2px 0; display: flex; flex-direction: column; gap: 7px; flex: 1; }
   .piece-title { font-family: var(--font-serif); font-size: clamp(20px, 1.9vw, 25px); line-height: 1.15; font-weight: 600; color: var(--navy); margin: 0; text-wrap: balance; }
@@ -1635,8 +1638,8 @@ a.dojo-chip:hover{border-color:var(--gold)}
 </a>
 <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><line x1="3" y1="7" x2="19" y2="7" stroke="currentColor" stroke-width="1.4"></line><line x1="3" y1="15" x2="19" y2="15" stroke="currentColor" stroke-width="1.4"></line></svg></button>
 <ul class="nav-links" data-for="artist">
-<li class="has-sub"><a href="#work">Pieces<span class="caret" aria-hidden="true"></span></a><ul class="nav-sub"><li><a href="#jewelry">Jewelry</a></li><li><a href="#jewelry-pendants">· Pendants</a></li><li><a href="#teardrop-kittens">·· Teardrop Kittens</a></li><li><a href="#jewelry-rings">· Rings</a></li><li><a href="#jewelry-origami">· Origami Jewelry</a></li><li><a href="#shodo">Calligraphy</a></li><li><a href="#shodo-poems">· Poems &amp; Long Form</a></li><li><a href="#shodo-characters">· One &amp; Two Characters</a></li><li><a href="#shodo-paintings">· Sumi-e Paintings</a></li><li><a href="#origami">Origami</a></li></ul></li>
-<li class="has-sub"><a href="#events-exhibitions">Events &amp; Exhibitions<span class="caret" aria-hidden="true"></span></a><ul class="nav-sub"><li><a href="#exp-dsc">Calligraphy Booth · Detroit Shipping Co.</a></li><li><a href="#exp-michigan-central">Calligraphy Class · Michigan Central</a></li><li><a href="#exp-chinatown">Artist Stall · Chinatown Block Party</a></li><li><a href="#exp-bbac">Group Exhibition · BBAC</a></li></ul></li>
+<li class="has-sub"><a href="#work">Pieces<span class="caret" aria-hidden="true"></span></a><ul class="nav-sub"><li><a href="#jewelry">Jewelry</a></li><li><a href="#jewelry-pendants">· Pendants</a></li><li><a href="#teardrop-kittens">·· Teardrop Kittens</a></li><li><a href="#jewelry-rings">· Rings</a></li><li><a href="#jewelry-origami">· Origami Earrings</a></li><li><a href="#shodo">Calligraphy</a></li><li><a href="#shodo-poems">· Poems &amp; Long Form</a></li><li><a href="#shodo-characters">· One &amp; Two Characters</a></li><li><a href="#shodo-paintings">· Sumi-e Paintings</a></li><li><a href="#origami">Origami</a></li></ul></li>
+<li class="has-sub"><a href="#events-exhibitions">Events &amp; Exhibitions<span class="caret" aria-hidden="true"></span></a><ul class="nav-sub"><li><a href="#exp-noel-night">Noel Night · Detroit Shipping Co.</a></li><li><a href="#exp-dsc">Calligraphy Booth · Detroit Shipping Co.</a></li><li><a href="#exp-michigan-central">Calligraphy Class · Michigan Central</a></li><li><a href="#exp-chinatown">Artist Stall · Chinatown Block Party</a></li><li><a href="#exp-bbac">Group Exhibition · BBAC</a></li></ul></li>
 <li class="has-sub"><a href="#photography">Photography<span class="caret" aria-hidden="true"></span></a><ul class="nav-sub"><li><a href="#photo-places">Places</a></li><li><a href="#photo-portraits">Portraits</a></li><li><a href="#photo-product">Product</a></li></ul></li>
 <li class="has-sub"><a href="#commissions">Commissions<span class="caret" aria-hidden="true"></span></a><ul class="nav-sub"><li><a href="#commissions-jewelry">Jewelry</a></li><li><a href="#commissions-hanko">Hanko · Name Seals</a></li><li><a href="#commissions-shodo">Calligraphy</a></li></ul></li>
 <li class="has-sub"><a href="#experiences">Experiences<span class="caret" aria-hidden="true"></span></a><ul class="nav-sub"><li class="nav-sub-label">Skill Exchanges</li><li><a href="#exp-blacksmithing">Blacksmithing</a></li><li><a href="#exp-artisans">Local Japanese Artisans</a></li><li><a href="#exp-teachers">Shodo Teachers</a></li><li class="nav-sub-label">Forging</li><li><a href="#forging">Sword Forging · Seki</a></li></ul></li>
@@ -1726,11 +1729,11 @@ a.dojo-chip:hover{border-color:var(--gold)}
             </div>
           </figure>
           <figure class="piece-card">
-            <div class="piece-mat"><img src="assets/jewelry/dragon-necklace.jpg" alt="Dragon Necklace: silver dragon head pendant cradling an oval labradorite cabochon on a black cord" loading="lazy" /></div>
+            <div class="piece-mat"><img src="assets/jewelry/dragon-necklace-1.jpg" alt="Dragon Necklace, front view: a horned silver dragon head whose body arcs over a prong-set teardrop labradorite and ends in a finned tail, on a box chain" loading="lazy" /></div><div class="piece-thumbs"><button type="button" class="is-on" data-src="assets/jewelry/dragon-necklace-1.jpg" data-alt="Dragon Necklace, front view" aria-label="Front view"><img src="assets/jewelry/dragon-necklace-1.jpg" alt="" loading="lazy" /></button><button type="button" data-src="assets/jewelry/dragon-necklace-2.jpg" data-alt="Dragon Necklace, angled view showing the horns, prong setting and the stone's depth" aria-label="Angled view"><img src="assets/jewelry/dragon-necklace-2.jpg" alt="" loading="lazy" /></button><button type="button" data-src="assets/jewelry/dragon-necklace-3.jpg" data-alt="Dragon Necklace, close front view showing the labradorite's blue flash" aria-label="Close front view"><img src="assets/jewelry/dragon-necklace-3.jpg" alt="" loading="lazy" /></button></div>
             <div class="piece-body">
               <h4 class="piece-title">Dragon Necklace</h4>
               <p class="piece-spec">Sterling Silver · Labradorite</p>
-              <p class="piece-desc">A horned dragon's head guards a glowing labradorite cabochon on a black cord.</p>
+              <p class="piece-desc">A horned dragon curls its body over a glowing teardrop of labradorite, held in silver prongs on a box chain.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
               <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
             </div>
@@ -1791,6 +1794,26 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <h4 class="piece-title">Silver Rose</h4>
               <p class="piece-spec">Sterling Silver &amp; Copper</p>
               <p class="piece-desc">A hand-formed silver rosebud on a curving stem, set with two copper leaves.</p>
+              <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
+              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+            </div>
+          </figure>
+          <figure class="piece-card">
+            <div class="piece-mat"><img src="assets/jewelry/sun-and-moon-1.jpg" alt="Sun and Moon, front view: a white pearl set at the top of a silver ring, above a faceted round rutilated golden quartz held in four prongs, on a box chain" loading="lazy" /></div><div class="piece-thumbs"><button type="button" class="is-on" data-src="assets/jewelry/sun-and-moon-1.jpg" data-alt="Sun and Moon, front view" aria-label="Front view"><img src="assets/jewelry/sun-and-moon-1.jpg" alt="" loading="lazy" /></button><button type="button" data-src="assets/jewelry/sun-and-moon-2.jpg" data-alt="Sun and Moon, left angled view showing the golden rutile needles in the quartz" aria-label="Left angled view"><img src="assets/jewelry/sun-and-moon-2.jpg" alt="" loading="lazy" /></button><button type="button" data-src="assets/jewelry/sun-and-moon-3.jpg" data-alt="Sun and Moon, right angled view showing the prong setting and pearl" aria-label="Right angled view"><img src="assets/jewelry/sun-and-moon-3.jpg" alt="" loading="lazy" /></button></div>
+            <div class="piece-body">
+              <h4 class="piece-title">Sun and Moon</h4>
+              <p class="piece-spec">Sterling Silver · Pearl · Rutilated Golden Quartz</p>
+              <p class="piece-desc">A pearl moon rises inside a silver ring above a prong-set sun of rutilated golden quartz.</p>
+              <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
+              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+            </div>
+          </figure>
+          <figure class="piece-card">
+            <div class="piece-mat"><img src="assets/jewelry/moss-agate-bar-1.jpg" alt="Moss Agate Bar, front view: a rectangular bar of Indonesian moss agate, sky-blue chalcedony beside grey-green moss inclusions, held by silver prongs on a black cord" loading="lazy" /></div><div class="piece-thumbs"><button type="button" class="is-on" data-src="assets/jewelry/moss-agate-bar-1.jpg" data-alt="Moss Agate Bar, front view" aria-label="Front view"><img src="assets/jewelry/moss-agate-bar-1.jpg" alt="" loading="lazy" /></button><button type="button" data-src="assets/jewelry/moss-agate-bar-2.jpg" data-alt="Moss Agate Bar, angled view showing the stone's depth and the silver prong setting" aria-label="Angled view"><img src="assets/jewelry/moss-agate-bar-2.jpg" alt="" loading="lazy" /></button></div>
+            <div class="piece-body">
+              <h4 class="piece-title">Moss Agate Bar</h4>
+              <p class="piece-spec">Sterling Silver · Indonesian Moss Agate</p>
+              <p class="piece-desc">A bar of Indonesian moss agate, where a river of blue chalcedony runs beside a bank of moss, held in a simple silver prong frame.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
               <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
             </div>
@@ -1875,8 +1898,38 @@ a.dojo-chip:hover{border-color:var(--gold)}
             </div>
           </figure>
         </div>
-        <p class="commission-group-label" id="jewelry-origami"><span class="diamond" aria-hidden="true"></span>Origami Jewelry</p>
+        <p class="commission-group-label" id="jewelry-origami"><span class="diamond" aria-hidden="true"></span>Origami Earrings</p>
         <div class="piece-grid">
+          <figure class="piece-card">
+            <div class="piece-mat"><img src="assets/jewelry/origami-masu-earrings.jpg" alt="Masu Box Earrings: three pairs of tiny folded chiyogami masu boxes in blue, purple and gold, and green and black, each pair in a white gift box" loading="lazy" /></div>
+            <div class="piece-body">
+              <h4 class="piece-title">Masu Box Earrings</h4>
+              <p class="piece-spec">Chiyogami · Silver or Gold-tone Hooks</p>
+              <p class="piece-desc">Tiny folded masu boxes in gold-printed chiyogami, offered in several paper patterns.</p>
+              <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
+              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+            </div>
+          </figure>
+          <figure class="piece-card">
+            <div class="piece-mat piece-mat--wide"><img src="assets/jewelry/origami-crane-earrings.jpg" alt="Crane Earrings: a pair of folded paper cranes in red, green and navy chiyogami with gold accents, hanging from gold-tone hooks" loading="lazy" /></div>
+            <div class="piece-body">
+              <h4 class="piece-title">Crane Earrings</h4>
+              <p class="piece-spec">Chiyogami · Gold-tone Hooks</p>
+              <p class="piece-desc">A pair of folded paper cranes in red, green and navy chiyogami traced with gold.</p>
+              <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
+              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+            </div>
+          </figure>
+          <figure class="piece-card">
+            <div class="piece-mat piece-mat--wide"><img src="assets/jewelry/origami-butterfly-earrings.jpg" alt="Butterfly Earrings: four pairs of folded paper butterflies in red, pink and gold, coral and white, and turquoise, each pair in a white gift box" loading="lazy" /></div>
+            <div class="piece-body">
+              <h4 class="piece-title">Butterfly Earrings</h4>
+              <p class="piece-spec">Chiyogami · Silver or Gold-tone Hooks</p>
+              <p class="piece-desc">Folded paper butterflies in floral chiyogami, offered in several paper patterns.</p>
+              <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
+              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+            </div>
+          </figure>
           <figure class="piece-card is-sold">
             <div class="piece-mat"><img src="assets/jewelry/origami-earrings.jpg" alt="Origami Earrings: a pair of folded chiyogami paper cranes on gold-fill ear hooks" loading="lazy" /></div>
             <div class="piece-body">
@@ -1903,28 +1956,29 @@ a.dojo-chip:hover{border-color:var(--gold)}
           </p>
           <div class="practice-credit">
             <strong>Exhibited</strong>
-            Heike Monogatari opening verse, Birmingham Bloomfield Art Center Student Showcase.
+            Heike Monogatari opening verse, Birmingham Bloomfield Art Center Student Showcase. Heike Monogatari and Furuike ya, Detroit Shipping Company galleries, curated by discowalls.
           </div>
         </div>
         <p class="commission-group-label" id="shodo-poems"><span class="diamond" aria-hidden="true"></span>Poems &amp; Long Form</p>
         <div class="piece-grid">
           <figure class="piece-card">
-            <div class="piece-mat"><img src="assets/pieces/shodo-heike-v2.jpg" alt="Shodo of the Heike Monogatari opening verse: 祇園精舎の鐘の声… brushed in four vertical columns with a red seal, framed and hung at the BBAC gallery" loading="lazy" /></div>
+            <div class="piece-mat"><img src="assets/pieces/shodo-heike-v3.jpg" alt="Shodo of the Heike Monogatari opening verse: 祇園精舎の鐘の声… brushed in four vertical columns on white board with a red seal at lower left" loading="lazy" /></div><div class="piece-thumbs"><button type="button" class="is-on" data-src="assets/pieces/shodo-heike-v3.jpg" data-alt="Heike Monogatari, the calligraphy on its own" aria-label="The calligraphy"><img src="assets/pieces/shodo-heike-v3.jpg" alt="" loading="lazy" /></button><button type="button" data-src="assets/events/dsc-heike-1.jpg" data-alt="Heike Monogatari hung on the green wall at Detroit Shipping Company on Noel Night, Skyler giving a thumbs up beside the DJ booth" data-pos="60% 50%" aria-label="Hung at Detroit Shipping Company, with Skyler"><img src="assets/events/dsc-heike-1.jpg" alt="" loading="lazy" /></button><button type="button" data-src="assets/events/dsc-heike-2.jpg" data-alt="Heike Monogatari hung on the green wall at Detroit Shipping Company on Noel Night, behind a DJ at a red-draped table" data-pos="70% 50%" aria-label="Hung at Detroit Shipping Company, behind the DJ booth"><img src="assets/events/dsc-heike-2.jpg" alt="" loading="lazy" /></button></div>
             <div class="piece-body">
               <h4 class="piece-title">Heike Monogatari · Opening Verse</h4>
               <p class="piece-spec">平家物語 · The Tale of the Heike</p>
-              <p class="piece-desc">The celebrated opening lines, “the sound of the Gion Shōja bells echoes the impermanence of all things,” brushed in four columns and sealed. Exhibited at the BBAC Commons Gallery, 2026.</p>
+              <p class="piece-desc">The celebrated opening lines, “the sound of the Gion Shōja bells echoes the impermanence of all things,” brushed in four columns and sealed. First exhibited at the BBAC Commons Gallery in 2026, it moved to the Detroit Shipping Company galleries, curated by discowalls, for <a href="#exp-noel-night">Noel Night</a> on December 5, 2026.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
               <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
             </div>
           </figure>
           <figure class="piece-card">
-            <div class="piece-mat"><img src="assets/pieces/shodo-furuike-v2.jpg" alt="Framed vertical shodo of Bashō's haiku 古池や 蛙飛び込む 水の音 in three cascading columns, a green origami frog mounted mid-leap beside 飛び込む, with a red seal" loading="lazy" /></div>
+            <div class="piece-mat"><img src="assets/pieces/shodo-furuike-v2.jpg" alt="Framed vertical shodo of Bashō's haiku 古池や 蛙飛び込む 水の音 in three cascading columns, a green origami frog mounted mid-leap beside 飛び込む, with a red seal" loading="lazy" /></div><div class="piece-thumbs"><button type="button" class="is-on" data-src="assets/pieces/shodo-furuike-v2.jpg" data-alt="Furuike ya, the calligraphy on its own" aria-label="The calligraphy"><img src="assets/pieces/shodo-furuike-v2.jpg" alt="" loading="lazy" /></button><button type="button" data-src="assets/events/dsc-furuike.jpg" data-alt="Skyler seated at a table gesturing up to Furuike ya, framed and hung on the wall at Detroit Shipping Company beside a framed photograph" aria-label="Hung at Detroit Shipping Company, with Skyler"><img src="assets/events/dsc-furuike.jpg" alt="" loading="lazy" /></button></div>
             <div class="piece-body">
               <h4 class="piece-title">Furuike ya · Bashō</h4>
               <p class="piece-spec">古池や · The Old Pond</p>
               <p class="piece-desc">Bashō's haiku brushed in three cascading columns on a tall framed panel, with an origami frog mounted mid-leap beside 飛び込む (“jumps in”).</p>
               <p class="piece-desc">Written in 1686, it is the most famous haiku in Japanese. With one sound breaking the stillness of an old pond, Bashō turned the form from wordplay toward quiet observation, a moment that holds both permanence and passing.</p>
+              <p class="piece-desc">Moved to the Detroit Shipping Company galleries, curated by discowalls, for <a href="#exp-noel-night">Noel Night</a> on December 5, 2026.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
               <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
             </div>
@@ -2066,7 +2120,40 @@ a.dojo-chip:hover{border-color:var(--gold)}
       <div class="seki" id="events">
         
 
-        <article class="exp-item" id="exp-dsc" style="border-top:0;padding-top:0;">
+        <article class="exp-item" id="exp-noel-night" style="border-top:0;padding-top:0;">
+          <div class="exp-meta">
+            <p class="exp-cat"><span class="diamond" aria-hidden="true"></span>Gallery Installation · Artist Booth</p>
+            <p class="exp-place">Detroit Shipping Company, Detroit, MI · Galleries curated by discowalls</p>
+            <p class="exp-place" style="margin-top:9px;color:var(--gold-ink);">December 5, 2026</p>
+          </div>
+          <div class="exp-body">
+            <h3 class="exp-title">Noel Night at Detroit Shipping Company</h3>
+            <p class="exp-desc">Detroit Shipping Company's Noel Night marked the transfer of two of my calligraphy works to its galleries, curated by discowalls: the <em>Heike Monogatari</em> opening verse, 祇園精舎の鐘の声…, first shown at the BBAC Commons Gallery, and Bashō's <em>Furuike ya</em>. The evening also included a holiday vendor market, where I hosted a Pure Sky Creations booth with calligraphy prints of 永, 吉, 美, and 勝, sterling silver pendants, and origami crane, butterfly, and masu box earrings. Visitors could also commission a word brushed while they watched, or pick up the brush and try calligraphy themselves.</p>
+            <div class="noel-grid">
+              <div class="noel-row">
+                <figure style="--ar:1.5"><img src="assets/events/dsc-heike-1.jpg" width="1800" height="1200" alt="Skyler giving a thumbs up beside the DJ booth, the Heike Monogatari calligraphy hung on the green wall behind" loading="lazy" /></figure>
+                <figure style="--ar:0.6667"><img src="assets/events/dsc-furuike.jpg" width="1200" height="1800" alt="Skyler seated at a table gesturing up to Furuike ya, framed and hung on the wall at Detroit Shipping Company beside a framed photograph" loading="lazy" /></figure>
+                <figure style="--ar:1.5"><img src="assets/events/dsc-heike-2.jpg" width="1800" height="1200" alt="A DJ at a red-draped table dressed with pine garland, the Heike Monogatari calligraphy hung on the green wall behind" loading="lazy" /></figure>
+              </div>
+              <div class="noel-row">
+                <figure style="--ar:1.5"><img src="assets/events/noel-booth-1.jpg" width="1800" height="1200" alt="Skyler with arms spread behind the Pure Sky Creations booth, calligraphy boards of 永, 吉, 美, and 勝 above rows of pendants on black and white busts and boxed origami earrings" loading="lazy" /></figure>
+                <figure style="--ar:1.5"><img src="assets/events/noel-booth-4.jpg" width="1800" height="1200" alt="The booth table: 永, 吉, 美, and 勝 boards behind sterling silver pendants, boxed origami earrings, and the Noel Night price list" loading="lazy" /></figure>
+              </div>
+              <div class="noel-row">
+                <figure style="--ar:1.5"><img src="assets/events/noel-booth-3.jpg" width="1800" height="1200" alt="Skyler at the booth beneath the Pure Sky Creations banner as two visitors browse the pendants and earrings" loading="lazy" /></figure>
+                <figure style="--ar:1.5"><img src="assets/events/noel-booth-2.jpg" width="1800" height="1200" alt="Skyler talking with two visitors leaning in over the table of pendants and earrings, brushes and ink set out for live commissions" loading="lazy" /></figure>
+                <figure style="--ar:1.5"><img src="assets/events/noel-booth-5.jpg" width="1800" height="1200" alt="Close view of the table display: calligraphy boards, pendants on black and white busts, and pairs of crane, butterfly, and masu box earrings" loading="lazy" /></figure>
+              </div>
+              <div class="noel-row">
+                <figure style="--ar:1.5"><img src="assets/events/noel-booth-6.jpg" width="1800" height="1200" alt="Skyler pointing out a pendant as a visitor holds up a bust to look closer" loading="lazy" /></figure>
+                <figure style="--ar:1.5"><img src="assets/events/noel-booth-7.jpg" width="1800" height="1200" alt="Skyler leaning over the table to show a couple the pendants and origami earrings" loading="lazy" /></figure>
+                <figure style="--ar:1.5"><img src="assets/events/noel-booth-8.jpg" width="1800" height="1200" alt="Skyler sorting freshly brushed sheets of 空 and 舞 at the commission station, a framed 武道 ensō beside the table" loading="lazy" /></figure>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="exp-item" id="exp-dsc">
           <div class="exp-meta">
             <p class="exp-cat"><span class="diamond" aria-hidden="true"></span>Experience Booth · Hosted</p>
             <p class="exp-place">Detroit Shipping Company, Detroit, MI</p>
@@ -3026,7 +3113,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
     }
 
     const lbPrev = document.getElementById('lbPrev'), lbNext = document.getElementById('lbNext'), lbCount = document.getElementById('lbCount');
-    const GROUPS = '.piece-card, .disc-shots, .proj-grid, .exp-shots, .mc-photos, .cb-grid, .origami-collage, .ph-places, .ph-portraits, .ph-product, .forge-frames, .seki';
+    const GROUPS = '.piece-card, .disc-shots, .proj-grid, .exp-shots, .mc-photos, .cb-grid, .noel-grid, .origami-collage, .ph-places, .ph-portraits, .ph-product, .forge-frames, .seki';
     let items = [], idx = 0, card = null;
     function show(i) {
       idx = (i + items.length) % items.length;
@@ -3071,8 +3158,8 @@ a.dojo-chip:hover{border-color:var(--gold)}
       if (lastFocus && lastFocus.focus) lastFocus.focus();
     }
 
-    document.querySelectorAll('.piece-thumbs').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const m=t.previousElementSibling.querySelector('img');m.src=b.dataset.src;m.alt=b.dataset.alt;t.querySelectorAll('button').forEach(x=>x.classList.toggle('is-on',x===b))}));
-    const selector = '.disc-shots img, .proj-grid img, .piece-mat img, .shot-frame img, .origami-collage img, .exp-shots img, .mc-photos img, .cb-grid img, .forge-frame img, .blade-photo img, .ph img';
+    document.querySelectorAll('.piece-thumbs').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const m=t.previousElementSibling.querySelector('img');m.src=b.dataset.src;m.alt=b.dataset.alt;m.style.objectPosition=b.dataset.pos||'';t.querySelectorAll('button').forEach(x=>x.classList.toggle('is-on',x===b))}));
+    const selector = '.disc-shots img, .proj-grid img, .piece-mat img, .shot-frame img, .origami-collage img, .exp-shots img, .mc-photos img, .cb-grid img, .noel-grid img, .forge-frame img, .blade-photo img, .ph img';
     document.querySelectorAll(selector).forEach(img => {
       if (img.closest('.piece-thumbs')) return;
       img.style.cursor = 'zoom-in';
