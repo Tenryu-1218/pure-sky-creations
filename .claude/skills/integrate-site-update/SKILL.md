@@ -54,6 +54,13 @@ Move every file from the update into `pure-sky-creations/` at the same relative 
 done
 ```
 
+Then turn the merged page back into data, so the piece cards come from `site-src/pieces.json` and keep their Square links (see `site-src/README.md`):
+
+```bash
+node scripts/extract.mjs     # reports any piece that is no longer on the page
+node scripts/build.mjs       # with SQUARE_ACCESS_TOKEN set, also refreshes prices and sold status
+```
+
 ## 4. Delete what the update replaced
 
 Run `git rm` on the files listed under **NEWLY ORPHANED**. The new page stopped using them, and they stay recoverable from git history. Name them in the final report, because a removed photo may be worth a second look.
@@ -82,7 +89,7 @@ Read the screenshot and confirm the page is styled and images load. Also use `--
 Stage by explicit path so stray files stay out of the deploy, and summarize real content changes from the diff of `index.html`, such as pieces added, sold or reorganized.
 
 ```bash
-git add pure-sky-creations
+git add pure-sky-creations site-src
 git status --short    # read this: only site files, no update folder
 git commit            # e.g. "Update site for 2026-11-07: reorganize jewelry and shodo, add new pieces"
 git push origin main

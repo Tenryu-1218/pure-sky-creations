@@ -1,0 +1,871 @@
+{
+  "square": {
+    "locationId": "LVNKRRW40D9C3"
+  },
+  "pieces": [
+    {
+      "id": "azure-souls",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "LOYJWCHJPYKLR37AV6ZVWXJX",
+        "itemName": "Azure Souls"
+      },
+      "title": "Azure Souls",
+      "spec": "Sterling Silver · Blue Emerald",
+      "description": [
+        "Two silver koi arc around a trillion-cut blue emerald held in a slim ring."
+      ],
+      "image": {
+        "src": "assets/jewelry/azure-souls-1.jpg",
+        "alt": "Azure Souls, front view: two silver koi circling a ring around a prong-set, trillion-cut blue emerald, on a box chain"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/azure-souls-1.jpg",
+          "alt": "Azure Souls, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/azure-souls-2.jpg",
+          "alt": "Azure Souls, left angled view",
+          "label": "Left angled view"
+        },
+        {
+          "src": "assets/jewelry/azure-souls-3.jpg",
+          "alt": "Azure Souls, right angled view",
+          "label": "Right angled view"
+        }
+      ],
+      "status": "available",
+      "priceCents": 50000
+    },
+    {
+      "id": "dragon-necklace",
+      "group": "jewelry-pendants",
+      "title": "Dragon Necklace",
+      "spec": "Sterling Silver · Labradorite",
+      "description": [
+        "A horned dragon curls its body over a glowing teardrop of labradorite, held in silver prongs on a box chain."
+      ],
+      "image": {
+        "src": "assets/jewelry/dragon-necklace-1.jpg",
+        "alt": "Dragon Necklace, front view: a horned silver dragon head whose body arcs over a prong-set teardrop labradorite and ends in a finned tail, on a box chain"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/dragon-necklace-1.jpg",
+          "alt": "Dragon Necklace, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/dragon-necklace-2.jpg",
+          "alt": "Dragon Necklace, angled view showing the horns, prong setting and the stone's depth",
+          "label": "Angled view"
+        },
+        {
+          "src": "assets/jewelry/dragon-necklace-3.jpg",
+          "alt": "Dragon Necklace, close front view showing the labradorite's blue flash",
+          "label": "Close front view"
+        }
+      ],
+      "status": "available"
+    },
+    {
+      "id": "mystic-topaz-pendant",
+      "group": "jewelry-pendants",
+      "title": "Mystic Topaz Pendant",
+      "spec": "Sterling Silver &amp; Brass · Mystic Topaz",
+      "description": [
+        "A blue-green mystic topaz prong-set in sterling silver between a pair of brass oak-leaf wings."
+      ],
+      "image": {
+        "src": "assets/jewelry/mystic-topaz-pendant.jpg?v=2",
+        "alt": "Mystic Topaz Pendant, front view: oval mystic topaz prong-set in a sterling silver ring between two brass oak-leaf wings, on a box chain"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/mystic-topaz-pendant.jpg?v=2",
+          "alt": "Mystic Topaz Pendant, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/mystic-topaz-pendant-2.jpg",
+          "alt": "Mystic Topaz Pendant, left side view showing the prong setting and leaf wing",
+          "label": "Left side view"
+        },
+        {
+          "src": "assets/jewelry/mystic-topaz-pendant-3.jpg",
+          "alt": "Mystic Topaz Pendant, right side view showing the stone profile and leaf wing",
+          "label": "Right side view"
+        }
+      ],
+      "status": "sold"
+    },
+    {
+      "id": "la-vie-en-amethyste",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "4Y6RWFLUTYC5PRRS2GC6K7MM",
+        "itemName": "La Vie En Amethyst"
+      },
+      "title": "La Vie en Améthyste",
+      "spec": "Silver &amp; Copper · Amethyst",
+      "description": [
+        "A trillion amethyst meets a silver rose on a slender vine with copper leaves."
+      ],
+      "image": {
+        "src": "assets/jewelry/la-vie-en-amethyste-1.jpg?v=2",
+        "alt": "La Vie en Améthyste, front view: prong-set trillion amethyst at the end of a crossing silver vine with a silver rosebud and two copper leaves, on a box chain"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/la-vie-en-amethyste-1.jpg?v=2",
+          "alt": "La Vie en Améthyste, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/la-vie-en-amethyste-2.jpg?v=2",
+          "alt": "La Vie en Améthyste, front view, full drape",
+          "label": "Front view, full drape"
+        },
+        {
+          "src": "assets/jewelry/la-vie-en-amethyste-3.jpg?v=2",
+          "alt": "La Vie en Améthyste, left angled view",
+          "label": "Left angled view"
+        },
+        {
+          "src": "assets/jewelry/la-vie-en-amethyste-4.jpg?v=2",
+          "alt": "La Vie en Améthyste, right angled view showing the rosebud",
+          "label": "Right angled view showing the rosebud"
+        }
+      ],
+      "status": "available",
+      "priceCents": 40000
+    },
+    {
+      "id": "midnight-sextant",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "GLK3GSZBUSQW4RRKV64ZWRNI",
+        "itemName": "Midnight Sextant"
+      },
+      "title": "Midnight Sextant",
+      "spec": "Sterling Silver · Labradorite",
+      "description": [
+        "Twin labradorite cabochons linked by a silver armature, like an instrument for night navigation."
+      ],
+      "image": {
+        "src": "assets/jewelry/midnight-sextant.jpg?v=2",
+        "alt": "Midnight Sextant, front view: round labradorite cabochon with two raised loops, linked by a silver frame and bar to a second labradorite drop, on a box chain"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/midnight-sextant.jpg?v=2",
+          "alt": "Midnight Sextant, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/midnight-sextant-2.jpg",
+          "alt": "Midnight Sextant, left angled view showing the labradorite flash and bezel depth",
+          "label": "Left angled view"
+        },
+        {
+          "src": "assets/jewelry/midnight-sextant-3.jpg",
+          "alt": "Midnight Sextant, right angled view showing the linked frame and drop bar",
+          "label": "Right angled view"
+        }
+      ],
+      "status": "sold",
+      "priceCents": 20000
+    },
+    {
+      "id": "sylvan",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "KNMNI3KJRV7ZG4I7TNFXX2FB",
+        "itemName": "Sylvan"
+      },
+      "title": "Sylvan",
+      "spec": "Silver &amp; Copper · Dendritic Opal",
+      "description": [
+        "A dendritic-opal landscape framed by a silver bird and drifting copper clouds."
+      ],
+      "image": {
+        "src": "assets/jewelry/sylvan-1.jpg?v=2",
+        "alt": "Sylvan, front view: a silver bird in flight hangs from an arched bar between two copper clouds, above an oval dendritic-opal pendant showing a branching tree"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/sylvan-1.jpg?v=2",
+          "alt": "Sylvan, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/sylvan-2.jpg?v=2",
+          "alt": "Sylvan, front view, bird turned to the right",
+          "label": "Front view, bird turned to the right"
+        },
+        {
+          "src": "assets/jewelry/sylvan-3.jpg?v=2",
+          "alt": "Sylvan, front view, bird turned to the left",
+          "label": "Front view, bird turned to the left"
+        },
+        {
+          "src": "assets/jewelry/sylvan-4.jpg?v=2",
+          "alt": "Sylvan, front view, bird facing forward",
+          "label": "Front view, bird facing forward"
+        },
+        {
+          "src": "assets/jewelry/sylvan-5.jpg?v=2",
+          "alt": "Sylvan, full front view on the stand",
+          "label": "Full front view on the stand"
+        },
+        {
+          "src": "assets/jewelry/sylvan-6.jpg?v=2",
+          "alt": "Sylvan, angled view",
+          "label": "Angled view"
+        }
+      ],
+      "status": "available",
+      "priceCents": 40000
+    },
+    {
+      "id": "jiggly-belly",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "RDV7SZ3T4B2OQIELBLYFMFT3",
+        "itemName": "Jiggly Belly"
+      },
+      "title": "Jiggly Belly",
+      "spec": "Sterling Silver · Cat Motif",
+      "description": [
+        "A perched cat and curling tail trace a slim silver bar across the collarbone."
+      ],
+      "image": {
+        "src": "assets/jewelry/jiggly-belly-1.jpg",
+        "alt": "Jiggly Belly, front view: a silver cat head and curled tail joined by a curved silver bar, with a box chain draped beneath like a belly"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/jiggly-belly-1.jpg",
+          "alt": "Jiggly Belly, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/jiggly-belly-2.jpg",
+          "alt": "Jiggly Belly, front view, closer",
+          "label": "Front view, closer"
+        },
+        {
+          "src": "assets/jewelry/jiggly-belly-3.jpg",
+          "alt": "Jiggly Belly, left angled view showing the cat head",
+          "label": "Left angled view showing the cat head"
+        },
+        {
+          "src": "assets/jewelry/jiggly-belly-4.jpg",
+          "alt": "Jiggly Belly, right angled view showing the curled tail",
+          "label": "Right angled view showing the curled tail"
+        }
+      ],
+      "status": "available",
+      "priceCents": 20000
+    },
+    {
+      "id": "silver-rose",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "SBLKXWS7WVS3FJ5RRWW3BPT6",
+        "itemName": "Silver Rose"
+      },
+      "title": "Silver Rose",
+      "spec": "Sterling Silver &amp; Copper",
+      "description": [
+        "A hand-formed silver rosebud on a curving stem, set with two copper leaves."
+      ],
+      "image": {
+        "src": "assets/jewelry/silver-rose-1.jpg",
+        "alt": "Silver Rose, front view: a small hand-formed silver rosebud on a curving silver stem with two copper leaves, on a box chain"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/silver-rose-1.jpg",
+          "alt": "Silver Rose, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/silver-rose-2.jpg",
+          "alt": "Silver Rose, angled view showing the layered petals",
+          "label": "Angled view showing the layered petals"
+        },
+        {
+          "src": "assets/jewelry/silver-rose-3.jpg",
+          "alt": "Silver Rose, side view showing the bail and stem",
+          "label": "Side view showing the bail and stem"
+        }
+      ],
+      "status": "available",
+      "priceCents": 30000
+    },
+    {
+      "id": "sun-and-moon",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "LEXMMPB2LBY3QOFGKWJGQI7H",
+        "itemName": "Sun and Moon"
+      },
+      "title": "Sun and Moon",
+      "spec": "Sterling Silver · Pearl · Rutilated Golden Quartz",
+      "description": [
+        "A pearl moon rises inside a silver ring above a prong-set sun of rutilated golden quartz."
+      ],
+      "image": {
+        "src": "assets/jewelry/sun-and-moon-1.jpg",
+        "alt": "Sun and Moon, front view: a white pearl set at the top of a silver ring, above a faceted round rutilated golden quartz held in four prongs, on a box chain"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/sun-and-moon-1.jpg",
+          "alt": "Sun and Moon, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/sun-and-moon-2.jpg",
+          "alt": "Sun and Moon, left angled view showing the golden rutile needles in the quartz",
+          "label": "Left angled view"
+        },
+        {
+          "src": "assets/jewelry/sun-and-moon-3.jpg",
+          "alt": "Sun and Moon, right angled view showing the prong setting and pearl",
+          "label": "Right angled view"
+        }
+      ],
+      "status": "available",
+      "priceCents": 25000
+    },
+    {
+      "id": "glacier-moss",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "CO6PYNXTHP22KQPZGJ2WZEI3",
+        "itemName": "Moss Agate Slab"
+      },
+      "title": "Glacier Moss",
+      "spec": "Sterling Silver · Indonesian Moss Agate",
+      "description": [
+        "A bar of Indonesian moss agate, where a river of blue chalcedony runs beside a bank of moss, held in a simple silver prong frame."
+      ],
+      "image": {
+        "src": "assets/jewelry/moss-agate-bar-1.jpg",
+        "alt": "Glacier Moss, front view: a rectangular bar of Indonesian moss agate, sky-blue chalcedony beside grey-green moss inclusions, held by silver prongs on a black cord"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/moss-agate-bar-1.jpg",
+          "alt": "Glacier Moss, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/moss-agate-bar-2.jpg",
+          "alt": "Glacier Moss, angled view showing the stone's depth and the silver prong setting",
+          "label": "Angled view"
+        }
+      ],
+      "status": "available",
+      "priceCents": 10000
+    },
+    {
+      "id": "star-crossed-lovers",
+      "group": "jewelry-pendants",
+      "square": {
+        "variationId": "UVTWSABA7FPA4WHAW7JUNTDD",
+        "itemName": "Star Crossed Lovers"
+      },
+      "title": "Star Crossed Lovers",
+      "spec": "Sterling Silver · Blue Tourmaline · Amethyst",
+      "description": [
+        "Two prong-set trillion stones, a blue tourmaline and an amethyst, share one silver frame, kept apart by a pair of diagonal bars."
+      ],
+      "image": {
+        "src": "assets/jewelry/star-crossed-lovers-1.jpg",
+        "alt": "Star Crossed Lovers, front view: a rectangular silver frame holding a prong-set trillion blue tourmaline above and a trillion amethyst below, parted by two diagonal silver bars, on a silver chain"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/star-crossed-lovers-1.jpg",
+          "alt": "Star Crossed Lovers, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/star-crossed-lovers-2.jpg",
+          "alt": "Star Crossed Lovers, front view, closer",
+          "label": "Front view, closer"
+        },
+        {
+          "src": "assets/jewelry/star-crossed-lovers-3.jpg",
+          "alt": "Star Crossed Lovers, left angled view",
+          "label": "Left angled view"
+        },
+        {
+          "src": "assets/jewelry/star-crossed-lovers-4.jpg",
+          "alt": "Star Crossed Lovers, right angled view",
+          "label": "Right angled view"
+        }
+      ],
+      "status": "available",
+      "priceCents": 40000
+    },
+    {
+      "id": "teardrop-kitten-african-azurite",
+      "group": "teardrop-kittens",
+      "title": "Teardrop Kitten · African Azurite",
+      "spec": "Sterling Silver · African Azurite",
+      "description": [
+        "Teal and indigo swirl through a polished azurite teardrop."
+      ],
+      "image": {
+        "src": "assets/jewelry/tk-african-azurite.jpg?v=2",
+        "alt": "Teardrop Kitten in African azurite, front view: silver cat with pointed ears and curled tail framing a teal-and-indigo teardrop, on a black cord"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/tk-african-azurite.jpg?v=2",
+          "alt": "Teardrop Kitten in African azurite, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/tk-african-azurite-2.jpg",
+          "alt": "Teardrop Kitten in African azurite, angled view showing the stone's markings and bezel",
+          "label": "Angled view"
+        },
+        {
+          "src": "assets/jewelry/tk-african-azurite-3.jpg",
+          "alt": "Teardrop Kitten in African azurite, three-quarter view showing the ears and curled tail",
+          "label": "Three-quarter view"
+        }
+      ],
+      "status": "available"
+    },
+    {
+      "id": "teardrop-kitten-blue-lace-agate",
+      "group": "teardrop-kittens",
+      "title": "Teardrop Kitten · Blue Lace Agate",
+      "spec": "Sterling Silver · Blue Lace Agate",
+      "description": [
+        "Soft sky-blue banding drifts through a gentle lace agate."
+      ],
+      "image": {
+        "src": "assets/jewelry/tk-blue-lace-agate.jpg?v=2",
+        "alt": "Teardrop Kitten in blue lace agate, front view: silver cat with pointed ears and curled tail framing a pale banded blue teardrop, on a black cord"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/tk-blue-lace-agate.jpg?v=2",
+          "alt": "Teardrop Kitten in blue lace agate, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/tk-blue-lace-agate-2.jpg",
+          "alt": "Teardrop Kitten in blue lace agate, angled view showing the bezel and curled tail",
+          "label": "Angled view"
+        },
+        {
+          "src": "assets/jewelry/tk-blue-lace-agate-3.jpg",
+          "alt": "Teardrop Kitten in blue lace agate, side view showing the bezel depth and linked head",
+          "label": "Side view"
+        }
+      ],
+      "status": "sold"
+    },
+    {
+      "id": "teardrop-kitten-dendritic-opal",
+      "group": "teardrop-kittens",
+      "title": "Teardrop Kitten · Dendritic Opal",
+      "spec": "Sterling Silver · Dendritic Opal",
+      "description": [
+        "Black dendrites branch like winter trees across a snow-white opal."
+      ],
+      "image": {
+        "src": "assets/jewelry/tk-dendritic-opal.jpg?v=2",
+        "alt": "Teardrop Kitten in dendritic opal, front view: silver cat with pointed ears and curled tail framing a black-and-white dendritic teardrop, on a black cord"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/tk-dendritic-opal.jpg?v=2",
+          "alt": "Teardrop Kitten in dendritic opal, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/tk-dendritic-opal-2.jpg",
+          "alt": "Teardrop Kitten in dendritic opal, side view showing the bezel wall and linked head",
+          "label": "Side view"
+        },
+        {
+          "src": "assets/jewelry/tk-dendritic-opal-3.jpg",
+          "alt": "Teardrop Kitten in dendritic opal, angled view showing the ears and curled tail",
+          "label": "Angled view"
+        }
+      ],
+      "status": "available"
+    },
+    {
+      "id": "teardrop-kitten-labradorite",
+      "group": "teardrop-kittens",
+      "title": "Teardrop Kitten · Labradorite",
+      "spec": "Sterling Silver · Labradorite",
+      "description": [
+        "A deep labradorite with an electric blue flash, hung on a fine silver chain."
+      ],
+      "image": {
+        "src": "assets/jewelry/tk-labradorite.jpg?v=2",
+        "alt": "Teardrop Kitten in labradorite, front view: silver cat with the chain threaded through its ears, framing a blue-flash labradorite teardrop"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/tk-labradorite.jpg?v=2",
+          "alt": "Teardrop Kitten in labradorite, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/tk-labradorite-2.jpg",
+          "alt": "Teardrop Kitten in labradorite, angled view showing the stone's flash and bezel",
+          "label": "Angled view"
+        },
+        {
+          "src": "assets/jewelry/tk-labradorite-3.jpg",
+          "alt": "Teardrop Kitten in labradorite, side view showing the bezel wall and tail",
+          "label": "Side view"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "teardrop-kitten-red-tiger-eye",
+      "group": "teardrop-kittens",
+      "title": "Teardrop Kitten · Red Tiger Eye",
+      "spec": "Sterling Silver · Red Tiger Eye",
+      "description": [
+        "Warm chatoyant bands of red tiger eye catch the light."
+      ],
+      "image": {
+        "src": "assets/jewelry/tk-red-tiger-eye.jpg?v=2",
+        "alt": "Teardrop Kitten in red tiger eye, front view: silver cat with pointed ears and curled tail framing a slender red-brown chatoyant teardrop, on a black cord"
+      },
+      "views": [
+        {
+          "src": "assets/jewelry/tk-red-tiger-eye.jpg?v=2",
+          "alt": "Teardrop Kitten in red tiger eye, front view",
+          "label": "Front view"
+        },
+        {
+          "src": "assets/jewelry/tk-red-tiger-eye-2.jpg",
+          "alt": "Teardrop Kitten in red tiger eye, side view showing the bezel wall and linked head",
+          "label": "Side view"
+        },
+        {
+          "src": "assets/jewelry/tk-red-tiger-eye-3.jpg",
+          "alt": "Teardrop Kitten in red tiger eye, angled view showing the stone's banding and curled tail",
+          "label": "Angled view"
+        }
+      ],
+      "status": "available"
+    },
+    {
+      "id": "double-banded-labradorite-ring",
+      "group": "jewelry-rings",
+      "title": "Double Banded Labradorite Ring",
+      "spec": "Sterling Silver · Labradorite",
+      "description": [
+        "A bezel-set labradorite floats above a split double band."
+      ],
+      "image": {
+        "src": "assets/jewelry/double-banded-labradorite-ring.jpg",
+        "alt": "Double Banded Labradorite Ring worn on a hand, bezel-set blue labradorite on a split band"
+      },
+      "status": "sold"
+    },
+    {
+      "id": "double-heart-ring",
+      "group": "jewelry-rings",
+      "title": "Double Heart Ring",
+      "spec": "Sterling Silver · Zirconium Stones",
+      "description": [
+        "Red and green stones cluster into twin blossoms across a silver band."
+      ],
+      "image": {
+        "src": "assets/jewelry/double-heart-ring.jpg",
+        "alt": "Double Heart Ring: cluster of red and green stones forming blossoms on a silver band"
+      },
+      "status": "sold"
+    },
+    {
+      "id": "masu-box-earrings",
+      "group": "jewelry-origami",
+      "square": {
+        "variationId": "TFA7XUTNVBQQ377K7ECZFUEN",
+        "itemName": "Origami Masu Box Earrings"
+      },
+      "title": "Masu Box Earrings",
+      "spec": "Chiyogami · Silver or Gold-tone Hooks",
+      "description": [
+        "Tiny folded masu boxes in gold-printed chiyogami, offered in several paper patterns."
+      ],
+      "image": {
+        "src": "assets/jewelry/origami-masu-earrings.jpg",
+        "alt": "Masu Box Earrings: three pairs of tiny folded chiyogami masu boxes in blue, purple and gold, and green and black, each pair in a white gift box"
+      },
+      "status": "available",
+      "priceCents": 4000
+    },
+    {
+      "id": "crane-earrings",
+      "group": "jewelry-origami",
+      "square": {
+        "variationId": "46TKZPB2K3I4JMJ5JPI5VI7Y",
+        "itemName": "Origami Crane Earrings"
+      },
+      "title": "Crane Earrings",
+      "spec": "Chiyogami · Gold-tone Hooks",
+      "description": [
+        "A pair of folded paper cranes in red, green and navy chiyogami traced with gold."
+      ],
+      "matClass": "piece-mat--wide",
+      "image": {
+        "src": "assets/jewelry/origami-crane-earrings.jpg",
+        "alt": "Crane Earrings: a pair of folded paper cranes in red, green and navy chiyogami with gold accents, hanging from gold-tone hooks"
+      },
+      "status": "available",
+      "priceCents": 4000
+    },
+    {
+      "id": "butterfly-earrings",
+      "group": "jewelry-origami",
+      "square": {
+        "variationId": "UM3U4WHSGRGS32N5PHCJ52SR",
+        "itemName": "Origami Butterfly Earrings"
+      },
+      "title": "Butterfly Earrings",
+      "spec": "Chiyogami · Silver or Gold-tone Hooks",
+      "description": [
+        "Folded paper butterflies in floral chiyogami, offered in several paper patterns."
+      ],
+      "matClass": "piece-mat--wide",
+      "image": {
+        "src": "assets/jewelry/origami-butterfly-earrings.jpg",
+        "alt": "Butterfly Earrings: four pairs of folded paper butterflies in red, pink and gold, coral and white, and turquoise, each pair in a white gift box"
+      },
+      "status": "available",
+      "priceCents": 3000
+    },
+    {
+      "id": "origami-earrings",
+      "group": "jewelry-origami",
+      "title": "Origami Earrings",
+      "spec": "Chiyogami · Gold-fill",
+      "description": [
+        "A pair of folded chiyogami paper cranes suspended from gold-fill hooks."
+      ],
+      "image": {
+        "src": "assets/jewelry/origami-earrings.jpg",
+        "alt": "Origami Earrings: a pair of folded chiyogami paper cranes on gold-fill ear hooks"
+      },
+      "status": "sold"
+    },
+    {
+      "id": "heike-monogatari-opening-verse",
+      "group": "shodo-poems",
+      "square": {
+        "variationId": "TSVSTWHJG7HW6DWJDFYTXCCH",
+        "itemName": "Gion Shōja Large Calligraphy Print"
+      },
+      "title": "Heike Monogatari · Opening Verse",
+      "spec": "平家物語 · The Tale of the Heike",
+      "description": [
+        "The celebrated opening lines, “the sound of the Gion Shōja bells echoes the impermanence of all things,” brushed in four columns and sealed. First exhibited at the BBAC Commons Gallery in 2026, it moved to the Detroit Shipping Company galleries, curated by discowalls, for <a href=\"#exp-noel-night\">Noel Night</a> on December 5, 2026."
+      ],
+      "image": {
+        "src": "assets/pieces/shodo-heike-v3.jpg",
+        "alt": "Shodo of the Heike Monogatari opening verse: 祇園精舎の鐘の声… brushed in four vertical columns on white board with a red seal at lower left"
+      },
+      "views": [
+        {
+          "src": "assets/pieces/shodo-heike-v3.jpg",
+          "alt": "Heike Monogatari, the calligraphy on its own",
+          "label": "The calligraphy"
+        },
+        {
+          "src": "assets/events/dsc-heike-1.jpg",
+          "alt": "Heike Monogatari hung on the green wall at Detroit Shipping Company on Noel Night, Skyler giving a thumbs up beside DJ Girl Wunder at her booth",
+          "label": "Hung at Detroit Shipping Company, with Skyler",
+          "pos": "60% 50%"
+        },
+        {
+          "src": "assets/events/dsc-heike-2.jpg",
+          "alt": "Heike Monogatari hung on the green wall at Detroit Shipping Company on Noel Night, behind DJ Girl Wunder at her red-draped table",
+          "label": "Hung at Detroit Shipping Company, behind DJ Girl Wunder",
+          "pos": "70% 50%"
+        }
+      ],
+      "status": "available",
+      "priceCents": 50000
+    },
+    {
+      "id": "furuike-ya-basho",
+      "group": "shodo-poems",
+      "square": {
+        "variationId": "U4JPSWJ7PMA3IRWUOTTO454W",
+        "itemName": "Furu Ike Ya Large Calligraphy Print"
+      },
+      "title": "Furuike ya · Bashō",
+      "spec": "古池や · The Old Pond",
+      "description": [
+        "Bashō's haiku brushed in three cascading columns on a tall framed panel, with an origami frog mounted mid-leap beside 飛び込む (“jumps in”).",
+        "Written in 1686, it is the most famous haiku in Japanese. With one sound breaking the stillness of an old pond, Bashō turned the form from wordplay toward quiet observation, a moment that holds both permanence and passing.",
+        "Moved to the Detroit Shipping Company galleries, curated by discowalls, for <a href=\"#exp-noel-night\">Noel Night</a> on December 5, 2026."
+      ],
+      "image": {
+        "src": "assets/pieces/shodo-furuike-v2.jpg",
+        "alt": "Framed vertical shodo of Bashō's haiku 古池や 蛙飛び込む 水の音 in three cascading columns, a green origami frog mounted mid-leap beside 飛び込む, with a red seal"
+      },
+      "views": [
+        {
+          "src": "assets/pieces/shodo-furuike-v2.jpg",
+          "alt": "Furuike ya, the calligraphy on its own",
+          "label": "The calligraphy"
+        },
+        {
+          "src": "assets/events/dsc-furuike.jpg",
+          "alt": "Skyler seated at a table gesturing up to Furuike ya, framed and hung on the wall at Detroit Shipping Company beside a framed photograph",
+          "label": "Hung at Detroit Shipping Company, with Skyler"
+        }
+      ],
+      "status": "available",
+      "priceCents": 30000
+    },
+    {
+      "id": "kuhaku",
+      "group": "shodo-characters",
+      "title": "Kūhaku",
+      "spec": "空白 · Blank Space",
+      "description": [
+        "Two characters meaning “blank space,” the emptiness that allows a composition room to breathe."
+      ],
+      "image": {
+        "src": "assets/pieces/shodo-kuhaku.jpg",
+        "alt": "Shodo calligraphy of the two kanji 空白 (kūhaku, blank space) in black ink with a red seal"
+      },
+      "status": "available"
+    },
+    {
+      "id": "gi",
+      "group": "shodo-characters",
+      "title": "Gi",
+      "spec": "義 · Righteousness",
+      "description": [
+        "The character for righteousness, drawn in a single decisive gyōsho pass."
+      ],
+      "image": {
+        "src": "assets/pieces/shodo-gi.jpg",
+        "alt": "Shodo calligraphy of the kanji 義 (gi, righteousness) in gyosho brushwork with a red seal"
+      },
+      "status": "available"
+    },
+    {
+      "id": "bu",
+      "group": "shodo-characters",
+      "title": "Bu",
+      "spec": "武 · Martial",
+      "description": [
+        "A bold rendering of “martial,” with weight and restraint held in a single stroke."
+      ],
+      "image": {
+        "src": "assets/pieces/shodo-bu.jpg",
+        "alt": "Shodo calligraphy of the kanji 武 (bu, martial) in bold black brushwork with a red seal"
+      },
+      "status": "available"
+    },
+    {
+      "id": "kame",
+      "group": "shodo-characters",
+      "title": "Kame",
+      "spec": "亀 · Turtle",
+      "description": [
+        "The character for turtle, a symbol of longevity, brushed with a sweeping final stroke and joined by a folded green origami turtle."
+      ],
+      "image": {
+        "src": "assets/pieces/shodo-kame.jpg",
+        "alt": "Shodo calligraphy of the kanji 亀 (kame, turtle) in bold black brushwork with a red seal, paired with a green origami turtle"
+      },
+      "status": "sold"
+    },
+    {
+      "id": "hana-yellow",
+      "group": "shodo-characters",
+      "title": "Hana · Yellow",
+      "spec": "花 · Flower",
+      "description": [
+        "The character for flower, its last stroke curling upward like a stem, paired with a folded yellow origami blossom."
+      ],
+      "image": {
+        "src": "assets/pieces/shodo-hana-yellow.jpg",
+        "alt": "Shodo calligraphy of the kanji 花 (hana, flower) in black ink with a red seal, paired with a yellow origami flower"
+      },
+      "status": "available"
+    },
+    {
+      "id": "hana-purple",
+      "group": "shodo-characters",
+      "title": "Hana · Purple",
+      "spec": "花 · Flower",
+      "description": [
+        "A second rendering of 花, with its own brushwork and a folded purple origami blossom."
+      ],
+      "image": {
+        "src": "assets/pieces/shodo-hana-purple.jpg",
+        "alt": "Shodo calligraphy of the kanji 花 (hana, flower) in black ink with a red seal, paired with a purple origami flower"
+      },
+      "status": "available"
+    },
+    {
+      "id": "dragon-and-kimono-figure",
+      "group": "shodo-paintings",
+      "title": "Dragon &amp; Kimono Figure",
+      "spec": "墨絵 · Sumi-e",
+      "description": [
+        "A black dragon coils above a red-robed figure on the water, its scales caught in blue."
+      ],
+      "image": {
+        "src": "assets/pieces/dragon-kimono.jpg",
+        "alt": "Sumi-e of a black dragon with blue scale accents coiled above a red-robed kimono figure on water, with a red seal"
+      },
+      "status": "sold"
+    },
+    {
+      "id": "zen",
+      "group": "shodo-paintings",
+      "title": "Zen",
+      "spec": "禅 · Ensō &amp; Bonsai",
+      "description": [
+        "An ensō in black and red encircles a bonsai beneath the character for Zen."
+      ],
+      "image": {
+        "src": "assets/pieces/enso-zen.jpg",
+        "alt": "Ensō circle in black and red ink enclosing a bonsai, with the kanji 禅 and a red seal"
+      },
+      "status": "sold"
+    },
+    {
+      "id": "budo",
+      "group": "shodo-paintings",
+      "title": "Budō",
+      "spec": "武道 · Ensō &amp; Tree",
+      "description": [
+        "A bare ink tree takes root inside a sweeping ensō, paired with 武道, “the martial way.”"
+      ],
+      "image": {
+        "src": "assets/pieces/enso-budo.jpg",
+        "alt": "Ensō circle enclosing a bare ink tree on rock with the characters 武道 and a red seal"
+      },
+      "status": "sold"
+    }
+  ]
+}
