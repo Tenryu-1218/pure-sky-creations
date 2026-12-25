@@ -716,9 +716,9 @@
           "pos": "70% 50%"
         }
       ],
-      "status": "available",
+      "status": "pending",
       "priceCents": 50000,
-      "checkoutUrl": "https://square.link/u/MdcDuy6V"
+      "statusLabel": "Currently on display"
     },
     {
       "id": "furuike-ya-basho",
@@ -750,9 +750,9 @@
           "label": "Hung at Detroit Shipping Company, with Skyler"
         }
       ],
-      "status": "available",
+      "status": "pending",
       "priceCents": 30000,
-      "checkoutUrl": "https://square.link/u/fIoWJQsm"
+      "statusLabel": "Currently on display"
     },
     {
       "id": "kuhaku",

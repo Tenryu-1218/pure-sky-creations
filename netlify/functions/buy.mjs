@@ -95,6 +95,8 @@ export default async (req) => {
   const id = new URL(req.url).pathname.split('/').filter(Boolean).pop();
   const piece = data.pieces.find((p) => p.id === id);
   if (!piece) return redirect('/#work');
+  // Held by hand (pending sale, on display): not for sale, whatever Square's stock says.
+  if (piece.status === 'pending') return redirect(`/#${piece.group}`);
   const fallback = piece.status === 'available' && piece.checkoutUrl ? piece.checkoutUrl : '/#contact';
   if (!piece.square?.variationId || !process.env.SQUARE_ACCESS_TOKEN) return redirect(fallback);
   try {
