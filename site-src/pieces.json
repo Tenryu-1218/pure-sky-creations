@@ -37,7 +37,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 50000
+      "priceCents": 50000,
+      "checkoutUrl": "https://square.link/u/v3yaUpa1"
     },
     {
       "id": "dragon-necklace",
@@ -140,7 +141,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 40000
+      "priceCents": 40000,
+      "checkoutUrl": "https://square.link/u/zlAeF0Na"
     },
     {
       "id": "midnight-sextant",
@@ -227,7 +229,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 40000
+      "priceCents": 40000,
+      "checkoutUrl": "https://square.link/u/eyB6Ygc8"
     },
     {
       "id": "jiggly-belly",
@@ -268,7 +271,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 20000
+      "priceCents": 20000,
+      "checkoutUrl": "https://square.link/u/1EzPPFum"
     },
     {
       "id": "silver-rose",
@@ -304,7 +308,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 30000
+      "priceCents": 30000,
+      "checkoutUrl": "https://square.link/u/Y9ZBWrPR"
     },
     {
       "id": "sun-and-moon",
@@ -340,7 +345,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 25000
+      "priceCents": 25000,
+      "checkoutUrl": "https://square.link/u/2zt1ZyFr"
     },
     {
       "id": "glacier-moss",
@@ -371,7 +377,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 10000
+      "priceCents": 10000,
+      "checkoutUrl": "https://square.link/u/n8TPkwIt"
     },
     {
       "id": "star-crossed-lovers",
@@ -412,7 +419,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 40000
+      "priceCents": 40000,
+      "checkoutUrl": "https://square.link/u/J59jINuh"
     },
     {
       "id": "teardrop-kitten-african-azurite",
@@ -634,7 +642,8 @@
         "alt": "Crane Earrings: a pair of folded paper cranes in red, green and navy chiyogami with gold accents, hanging from gold-tone hooks"
       },
       "status": "available",
-      "priceCents": 4000
+      "priceCents": 4000,
+      "checkoutUrl": "https://square.link/u/k6ZYiME5"
     },
     {
       "id": "butterfly-earrings",
@@ -706,7 +715,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 50000
+      "priceCents": 50000,
+      "checkoutUrl": "https://square.link/u/MdcDuy6V"
     },
     {
       "id": "furuike-ya-basho",
@@ -739,7 +749,8 @@
         }
       ],
       "status": "available",
-      "priceCents": 30000
+      "priceCents": 30000,
+      "checkoutUrl": "https://square.link/u/fIoWJQsm"
     },
     {
       "id": "kuhaku",
