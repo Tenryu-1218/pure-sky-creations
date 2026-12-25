@@ -11,7 +11,8 @@ Usage:
              "caused by this update" and "already there"
 
 Exit code 1 if anything would break the deployed site: a missing asset, a
-wrong-case path, or a broken anchor this update introduced. Orphans and
+wrong-case path, a broken anchor this update introduced, or an update that
+drops the contact form or review code. Orphans and
 pre-existing anchor problems are reported but never fail the check.
 
 Paths are compared case-sensitively on purpose. Windows finds `Photo.JPG` when
@@ -30,7 +31,10 @@ ASSET_RE = re.compile(r"""(assets/[^"'`)\s\\<>]+)""")
 LOCAL_RE = re.compile(r"""(?:src|href)=["']([^"'#][^"']*)["']""")
 ID_RE = re.compile(r"""\bid=["']([^"']+)""")
 ANCHOR_RE = re.compile(r"""href=["']#([^"']+)""")
-NON_LOCAL = ("http:", "https:", "mailto:", "tel:", "about:", "data:", "//", "assets/")
+# Added in this repo, not in the design tool, so a fresh export arrives without them.
+SITE_HOOKS = ('data-netlify="true"', 'src="reviews.js"', 'id="reviewGrid"', 'href="review.html"')
+# "/buy/" links are answered by netlify/functions/buy.mjs, not by a file.
+NON_LOCAL = ("/buy/", "http:", "https:", "mailto:", "tel:", "about:", "data:", "//", "assets/")
 
 
 def clean(ref):
@@ -82,8 +86,10 @@ def main():
                   if r not in present and r.lower() in lower}
 
     old_refs, old_ids, old_broken = set(), set(), set()
+    lost_hooks = set()
     if a.baseline:
         old_html, old_refs = read_refs(a.baseline)
+        lost_hooks = {h for h in SITE_HOOKS if h in old_html and h not in html}
         old_ids = set(ID_RE.findall(old_html))
         old_broken = set(ANCHOR_RE.findall(old_html)) - old_ids
 
@@ -102,6 +108,7 @@ def main():
     show("MISSING (fails)", missing)
     show("WRONG CASE, 404s on Netlify (fails)", wrong_case)
     show("BROKEN ANCHORS from this update (fails)", new_broken)
+    show("FORM OR REVIEW CODE LOST in this update (fails)", lost_hooks)
     show("broken anchors already there", broken & old_broken)
     if a.baseline:
         show("sections removed by this update", old_ids - ids)
@@ -110,7 +117,7 @@ def main():
     if a.overlay:
         show("update assets the new page never uses", unused_new)
 
-    failed = missing or wrong_case or new_broken
+    failed = missing or wrong_case or new_broken or lost_hooks
     print("RESULT:", "FAIL" if failed else "PASS")
     return 1 if failed else 0
 

@@ -40,6 +40,7 @@ If it reports FAIL, don't push a broken page:
 - **Missing asset:** look for it in git history. Copy it into the site only if it is clearly the same file. Otherwise ask the user.
 - **Wrong case:** tell the user which path differs. Windows hides this, but it 404s on Netlify.
 - **Broken anchor:** usually a nav link to a removed section. Ask the user, because the fix changes their page.
+- **Form or review code lost:** design exports don't include the working contact form, the reviews section or the review link, and without them messages are silently thrown away. Copy those blocks from the baseline into the update's `index.html`: the `contactForm` tag with its honeypot line and submit handler, the `#reviews` section and `.review` styles, the "Leave a review" contact item, and the `reviews.js` script tag.
 
 Known false positives: `artist`, `engineer` and `warrior` are mode tabs handled by JavaScript (`data-mode-go`), so they always show as broken anchors with no matching `id`.
 
