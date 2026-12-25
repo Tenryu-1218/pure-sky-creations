@@ -35,20 +35,43 @@ written in the file (`available`, `pending`, `sold`).
 ## Buy links
 
 For a piece linked to Square, Acquire points at `/buy/<piece-id>`, a Netlify function
-(`netlify/functions/buy.mjs`). On each click it:
+(`netlify/functions/buy.mjs`). It:
 
 1. reads the piece's stock from Square, and sends the buyer back to the piece, marked sold, if none is left;
-2. uses that item's unpaid Square checkout link, if one exists;
-3. otherwise makes the next link and uses that one.
+2. asks for the ZIP code the piece is going to, and works out shipping (see below);
+3. sends the buyer to a Square checkout link with that shipping charge, reusing an unpaid one made for the
+   same ZIP in the last 30 minutes, or making the next one.
 
-Checkout links made through the Square API take one payment each, so an item with several in stock
-(the origami earrings) gets a fresh link after every sale. Each click handles one piece from start to
-finish. Clicks that arrive together share one link instead of each making their own. Square lets one of
-those buyers pay, and anyone else who clicks again gets the next link.
+Checkout links made through the Square API take one payment each and don't check stock. So whenever the
+function hands out a link, it deletes its own unpaid links for that piece that are older than 30 minutes.
+Otherwise an old tab could still pay for a piece that has sold. It only deletes links it made (their
+description starts with `Website:`).
 
-`checkoutUrl` in `pieces.json` is the fallback: the function sends buyers there if it has no token or
-Square fails. Pieces without a Square link but with a `checkoutUrl` link straight to it. Pieces with
-neither go to the contact form, with the piece named in the message, and say "Inquire to purchase".
+If the token is missing or Square fails, the buyer goes to the contact form. Pieces without a Square link
+but with a `checkoutUrl` link straight to it. Pieces with neither go to the contact form, with the piece
+named in the message, and say "Inquire to purchase".
+
+## Shipping
+
+`shipping.json` holds the USPS Ground Advantage prices, the USPS zone chart for ZIP 483xx, and the
+packages. A package is looked up by piece id first, then by group:
+
+```json
+"packages": {
+  "jewelry-pendants": { "lb": 0.5 },
+  "some-piece-id": { "lb": 6, "in": [30, 14, 4] }
+}
+```
+
+`lb` is the packed weight and `in` the box size in inches. Give the size for anything over a cubic foot
+or longer than 22 inches, because USPS charges more for those. Prices go up to 20 lb, counting size. **A piece with no package is sold with no
+shipping charge and no ZIP step.** The charge is postage only: no insurance beyond the $100 USPS includes,
+and nothing for packaging.
+
+The buyer can still type a different address on Square's page. The shipping line on the order names the ZIP
+that was charged for, so compare the two before mailing.
+
+When USPS changes its prices, update `ratesByLb` (pounds, then zones 1 to 8) and `fees`.
 
 ## Square access
 

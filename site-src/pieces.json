@@ -37,8 +37,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 50000,
-      "checkoutUrl": "https://square.link/u/v3yaUpa1"
+      "priceCents": 50000
     },
     {
       "id": "dragon-necklace",
@@ -141,8 +140,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 40000,
-      "checkoutUrl": "https://square.link/u/zlAeF0Na"
+      "priceCents": 40000
     },
     {
       "id": "midnight-sextant",
@@ -229,8 +227,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 40000,
-      "checkoutUrl": "https://square.link/u/eyB6Ygc8"
+      "priceCents": 40000
     },
     {
       "id": "jiggly-belly",
@@ -271,8 +268,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 20000,
-      "checkoutUrl": "https://square.link/u/1EzPPFum"
+      "priceCents": 20000
     },
     {
       "id": "silver-rose",
@@ -308,8 +304,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 30000,
-      "checkoutUrl": "https://square.link/u/Y9ZBWrPR"
+      "priceCents": 30000
     },
     {
       "id": "sun-and-moon",
@@ -345,8 +340,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 25000,
-      "checkoutUrl": "https://square.link/u/2zt1ZyFr"
+      "priceCents": 25000
     },
     {
       "id": "glacier-moss",
@@ -377,8 +371,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 10000,
-      "checkoutUrl": "https://square.link/u/n8TPkwIt"
+      "priceCents": 10000
     },
     {
       "id": "star-crossed-lovers",
@@ -419,8 +412,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 40000,
-      "checkoutUrl": "https://square.link/u/J59jINuh"
+      "priceCents": 40000
     },
     {
       "id": "teardrop-kitten-african-azurite",
@@ -622,8 +614,7 @@
         "alt": "Masu Box Earrings: three pairs of tiny folded chiyogami masu boxes in blue, purple and gold, and green and black, each pair in a white gift box"
       },
       "status": "available",
-      "priceCents": 4000,
-      "checkoutUrl": "https://square.link/u/KGyVcHlY"
+      "priceCents": 4000
     },
     {
       "id": "crane-earrings",
@@ -643,8 +634,7 @@
         "alt": "Crane Earrings: a pair of folded paper cranes in red, green and navy chiyogami with gold accents, hanging from gold-tone hooks"
       },
       "status": "available",
-      "priceCents": 4000,
-      "checkoutUrl": "https://square.link/u/k6ZYiME5"
+      "priceCents": 4000
     },
     {
       "id": "butterfly-earrings",
@@ -664,8 +654,7 @@
         "alt": "Butterfly Earrings: four pairs of folded paper butterflies in red, pink and gold, coral and white, and turquoise, each pair in a white gift box"
       },
       "status": "available",
-      "priceCents": 3000,
-      "checkoutUrl": "https://square.link/u/KR3KzeRg"
+      "priceCents": 3000
     },
     {
       "id": "origami-earrings",
@@ -717,8 +706,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 50000,
-      "checkoutUrl": "https://square.link/u/MdcDuy6V"
+      "priceCents": 50000
     },
     {
       "id": "furuike-ya-basho",
@@ -751,8 +739,7 @@
         }
       ],
       "status": "available",
-      "priceCents": 30000,
-      "checkoutUrl": "https://square.link/u/fIoWJQsm"
+      "priceCents": 30000
     },
     {
       "id": "kuhaku",

@@ -1,20 +1,17 @@
-// /buy/<piece-id>: send the buyer to a Square checkout link that is in stock
-// and not yet used.
+// /buy/<piece-id>: ask for a ZIP code, then send the buyer to a Square checkout
+// link with shipping to that ZIP, for a piece that is in stock.
 //
-// Links made through the Square API take one payment each and don't check
-// stock themselves. So on every click this function:
-//   1. reads the piece's stock from Square, and sends the buyer back to the
-//      piece (marked sold) if none is left;
-//   2. looks for an unpaid checkout link for that item and uses it;
-//   3. if every link for it has been paid, makes the next one.
-// Each click handles one piece from start to finish, so links and stock stay in
-// step. Two buyers who click together get the same link; Square lets one of
-// them pay, and the other is asked to click again, which issues the next link.
+// Links made through the Square API take one payment each and don't check stock
+// themselves. So this function reads stock before it hands out a link, reuses
+// an unpaid link only for the same ZIP and only for a short time, and deletes
+// its own older unpaid links so a forgotten tab can't pay for a sold piece.
 //
 // Needs SQUARE_ACCESS_TOKEN with ITEMS_READ, INVENTORY_READ, ORDERS_READ,
 // ORDERS_WRITE and PAYMENTS_WRITE. Without it, or if Square fails, the buyer
-// goes to the link saved in pieces.json, or to the contact form.
+// goes to the contact form. Shipping prices are in site-src/shipping.json.
 import data from '../../site-src/pieces.json' with { type: 'json' };
+import { packageFor, shippingCents } from '../lib/shipping.mjs';
+import { zipPage } from '../lib/zip-page.mjs';
 
 const API = process.env.SQUARE_API_BASE || 'https://connect.squareup.com';
 const LOCATION = data.square?.locationId;
@@ -72,37 +69,61 @@ export async function linksFor(variationId) {
     .sort((a, b) => String(b.link.created_at).localeCompare(String(a.link.created_at)));
 }
 
-export async function checkoutUrl(piece) {
+const HOLD_MS = 30 * 60 * 1000;
+const OURS = 'Website: ';
+
+// ship is { zip, cents }, or null for a piece with no package set.
+export async function checkoutUrl(piece, ship) {
   const variationId = piece.square.variationId;
-  if (!(await inStock(variationId) > 0)) return null;
+  const fee = ship && { name: `Shipping to ${ship.zip} (USPS)`, charge: { amount: ship.cents, currency: 'USD' } };
   const all = await linksFor(variationId);
-  const open = all.find((x) => !used(x.order));
-  if (open) return open.link.url;
-  // The key names the newest paid order, so clicks that race here make one link, not several.
-  const after = all[0]?.order.id || 'first';
+  const now = Date.now();
+  const open = all.filter((x) => !used(x.order) && x.link.description?.startsWith(OURS));
+  const fresh = (x) => now - Date.parse(x.link.created_at) < HOLD_MS;
+  const stale = open.filter((x) => !fresh(x));
+  await Promise.all(stale.map((x) => square('DELETE', `/v2/online-checkout/payment-links/${x.link.id}`)
+    .catch((err) => console.error(err))));
+
+  const same = open.find((x) => {
+    const f = x.link.checkout_options?.shipping_fee;
+    return fresh(x) && f?.name === fee?.name && f?.charge?.amount === fee?.charge.amount;
+  });
+  if (same) return same.link.url;
+  // Clicks that race here share a key, so they make one link, not several. The
+  // newest used order and the time slot keep a paid or deleted link from coming back.
+  const after = all.find((x) => used(x.order))?.order.id || 'first';
   const r = await square('POST', '/v2/online-checkout/payment-links', {
-    idempotency_key: `psc-${variationId}-${after}`.slice(0, 192),
-    description: `Website: ${piece.id}`,
+    idempotency_key: `psc-${variationId}-${after}-${ship ? `${ship.zip}-${ship.cents}` : 'none'}-${Math.floor(now / HOLD_MS)}`.slice(0, 192),
+    description: `${OURS}${piece.id}`,
     order: { location_id: LOCATION, line_items: [{ catalog_object_id: variationId, quantity: '1' }], pricing_options: { auto_apply_taxes: true } },
-    checkout_options: { ask_for_shipping_address: true },
+    checkout_options: { ask_for_shipping_address: true, ...(fee && { shipping_fee: fee }) },
+    ...(ship && { pre_populated_data: { buyer_address: { postal_code: ship.zip, country: 'US' } } }),
   });
   return r.payment_link.url;
 }
 
 const redirect = (to) => new Response(null, { status: 303, headers: { Location: to, 'Cache-Control': 'no-store' } });
+const page = (html, status = 200) => new Response(html, { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
 
 export default async (req) => {
-  const id = new URL(req.url).pathname.split('/').filter(Boolean).pop();
+  const url = new URL(req.url);
+  const id = url.pathname.split('/').filter(Boolean).pop();
   const piece = data.pieces.find((p) => p.id === id);
   if (!piece) return redirect('/#work');
-  const fallback = piece.status === 'available' && piece.checkoutUrl ? piece.checkoutUrl : '/#contact';
-  if (!piece.square?.variationId || !process.env.SQUARE_ACCESS_TOKEN) return redirect(fallback);
+  if (!piece.square?.variationId || !process.env.SQUARE_ACCESS_TOKEN) return redirect('/#contact');
   try {
-    const url = await checkoutUrl(piece);
-    return redirect(url || `/?sold=${encodeURIComponent(id)}#${piece.group}`);
+    if (!(await inStock(piece.square.variationId) > 0)) return redirect(`/?sold=${encodeURIComponent(id)}#${piece.group}`);
+    const pkg = packageFor(piece);
+    if (!pkg) return redirect(await checkoutUrl(piece, null));
+    const typed = url.searchParams.get('zip');
+    if (typed === null) return page(zipPage(piece));
+    const zip = (typed.trim().match(/^(\d{5})(-?\d{4})?$/) || [])[1];
+    const cents = zip ? shippingCents(pkg, zip) : null;
+    if (cents === null) return page(zipPage(piece, typed), 422);
+    return redirect(await checkoutUrl(piece, { zip, cents }));
   } catch (err) {
     console.error(err);
-    return redirect(fallback);
+    return redirect('/#contact');
   }
 };
 
