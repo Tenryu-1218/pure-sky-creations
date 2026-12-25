@@ -1605,7 +1605,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
 @media (max-width:600px){
 .section{padding:64px 0}.section-head{margin-bottom:40px}.section-title{max-width:none}
 .practice{padding:44px 0}.practice.practice--shop .practice-head{margin-bottom:24px}
-.hero{padding:40px 0 56px}.hero-eyebrow{margin-bottom:18px;font-size:11px;letter-spacing:.2em}.hero-statement{margin-top:24px;padding-left:16px}.hero-meta{margin-top:28px;gap:18px}
+.hero{padding:40px 0 56px}.hero-copy{min-width:0}.hero-eyebrow{flex-wrap:wrap;gap:4px 9px;margin-bottom:18px;font-size:11px;letter-spacing:.1em}.hero-statement{margin-top:24px;padding-left:16px}.hero-meta{margin-top:28px;gap:18px}
 .hero-emblem{width:min(62%,260px)}
 .nav-mark .wm-sub{font-size:10px;letter-spacing:.2em}.mode-tab{font-size:11px}.nav-sub .nav-sub-label{font-size:10.5px}.nav-sub a{padding:14px 0 14px 18px;font-size:12px}
 .piece-spec,.piece-buy,.cred-issuer,.contact-item .lbl,.field label,.hero-meta dt,.about-facts dt,.proj-stats dt,.brief-metric dt,.edu-rows dt,.cm-head span,.rq-head span{font-size:11px}
@@ -1700,7 +1700,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
 
       <div class="pieces-pay">
         <p class="pieces-pay-lead">Each piece is one of a kind and is offered as shown.</p>
-        <p class="pieces-pay-note">Payment may be made by secure card checkout through <strong>Stripe</strong> or by <strong>Zelle</strong>. Both options are listed beneath each piece.</p>
+        <p class="pieces-pay-note">To purchase a piece, choose <strong>Acquire</strong> to send an inquiry, or email <a href="mailto:pure.sky.creations.contact@gmail.com">pure.sky.creations.contact@gmail.com</a>. Payment by card or Zelle is arranged by reply.</p>
       </div>
 
       <!-- Practice 1 — Jewelry -->
@@ -1713,7 +1713,8 @@ a.dojo-chip:hover{border-color:var(--gold)}
             Recurring stones include labradorite, dendritic opal, amethyst, mystic topaz, ruby, and emerald.
           </p>
         </div>
-        <!-- To sell a piece: point its Acquire link at the piece's Stripe Payment Link (href="https://buy.stripe.com/...").
+        <!-- Acquire links to #contact and fills in the piece's name. Once a piece has a checkout link, point its
+             Acquire link there instead and update its piece-zelle line.
              Edit <span class="piece-status"> to a price like "$185", or "Sold" / "Reserved".
              To mark a piece sold, add class "is-sold" to its <figure class="piece-card">. -->
         <p class="commission-group-label" id="jewelry-pendants"><span class="diamond" aria-hidden="true"></span>Pendants</p>
@@ -1725,7 +1726,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Blue Emerald</p>
               <p class="piece-desc">Two silver koi arc around a trillion-cut blue emerald held in a slim ring.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1735,7 +1736,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Labradorite</p>
               <p class="piece-desc">A horned dragon curls its body over a glowing teardrop of labradorite, held in silver prongs on a box chain.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card is-sold">
@@ -1745,7 +1746,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver &amp; Brass · Mystic Topaz</p>
               <p class="piece-desc">A blue-green mystic topaz prong-set in sterling silver between a pair of brass oak-leaf wings.</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1755,7 +1756,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Silver &amp; Copper · Amethyst</p>
               <p class="piece-desc">A trillion amethyst meets a silver rose on a slender vine with copper leaves.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1765,7 +1766,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Labradorite</p>
               <p class="piece-desc">Twin labradorite cabochons linked by a silver armature, like an instrument for night navigation.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1775,7 +1776,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Silver &amp; Copper · Dendritic Opal</p>
               <p class="piece-desc">A dendritic-opal landscape framed by a silver bird and drifting copper clouds.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1785,7 +1786,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Cat Motif</p>
               <p class="piece-desc">A perched cat and curling tail trace a slim silver bar across the collarbone.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1795,7 +1796,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver &amp; Copper</p>
               <p class="piece-desc">A hand-formed silver rosebud on a curving stem, set with two copper leaves.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1805,7 +1806,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Pearl · Rutilated Golden Quartz</p>
               <p class="piece-desc">A pearl moon rises inside a silver ring above a prong-set sun of rutilated golden quartz.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1815,7 +1816,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Indonesian Moss Agate</p>
               <p class="piece-desc">A bar of Indonesian moss agate, where a river of blue chalcedony runs beside a bank of moss, held in a simple silver prong frame.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1825,7 +1826,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Blue Tourmaline · Amethyst</p>
               <p class="piece-desc">Two prong-set trillion stones, a blue tourmaline and an amethyst, share one silver frame, kept apart by a pair of diagonal bars.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
         </div>
@@ -1840,7 +1841,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · African Azurite</p>
               <p class="piece-desc">Teal and indigo swirl through a polished azurite teardrop.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card is-sold">
@@ -1850,7 +1851,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Blue Lace Agate</p>
               <p class="piece-desc">Soft sky-blue banding drifts through a gentle lace agate.</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1860,7 +1861,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Dendritic Opal</p>
               <p class="piece-desc">Black dendrites branch like winter trees across a snow-white opal.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card is-pending">
@@ -1870,7 +1871,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Labradorite</p>
               <p class="piece-desc">A deep labradorite with an electric blue flash, hung on a fine silver chain.</p>
               <div class="piece-foot"><span class="piece-status">Pending sale</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1880,7 +1881,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Red Tiger Eye</p>
               <p class="piece-desc">Warm chatoyant bands of red tiger eye catch the light.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
         </div>
@@ -1894,7 +1895,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Labradorite</p>
               <p class="piece-desc">A bezel-set labradorite floats above a split double band.</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card is-sold">
@@ -1904,7 +1905,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Sterling Silver · Zirconium Stones</p>
               <p class="piece-desc">Red and green stones cluster into twin blossoms across a silver band.</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
         </div>
@@ -1917,7 +1918,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Chiyogami · Silver or Gold-tone Hooks</p>
               <p class="piece-desc">Tiny folded masu boxes in gold-printed chiyogami, offered in several paper patterns.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1927,7 +1928,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Chiyogami · Gold-tone Hooks</p>
               <p class="piece-desc">A pair of folded paper cranes in red, green and navy chiyogami traced with gold.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1937,7 +1938,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Chiyogami · Silver or Gold-tone Hooks</p>
               <p class="piece-desc">Folded paper butterflies in floral chiyogami, offered in several paper patterns.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card is-sold">
@@ -1947,7 +1948,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">Chiyogami · Gold-fill</p>
               <p class="piece-desc">A pair of folded chiyogami paper cranes suspended from gold-fill hooks.</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
         </div>
@@ -1978,7 +1979,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">平家物語 · The Tale of the Heike</p>
               <p class="piece-desc">The celebrated opening lines, “the sound of the Gion Shōja bells echoes the impermanence of all things,” brushed in four columns and sealed. First exhibited at the BBAC Commons Gallery in 2026, it moved to the Detroit Shipping Company galleries, curated by discowalls, for <a href="#exp-noel-night">Noel Night</a> on December 5, 2026.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -1990,7 +1991,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-desc">Written in 1686, it is the most famous haiku in Japanese. With one sound breaking the stillness of an old pond, Bashō turned the form from wordplay toward quiet observation, a moment that holds both permanence and passing.</p>
               <p class="piece-desc">Moved to the Detroit Shipping Company galleries, curated by discowalls, for <a href="#exp-noel-night">Noel Night</a> on December 5, 2026.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
         </div>
@@ -2003,7 +2004,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">空白 · Blank Space</p>
               <p class="piece-desc">Two characters meaning “blank space,” the emptiness that allows a composition room to breathe.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -2013,7 +2014,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">義 · Righteousness</p>
               <p class="piece-desc">The character for righteousness, drawn in a single decisive gyōsho pass.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -2023,7 +2024,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">武 · Martial</p>
               <p class="piece-desc">A bold rendering of “martial,” with weight and restraint held in a single stroke.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card is-sold">
@@ -2033,7 +2034,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">亀 · Turtle</p>
               <p class="piece-desc">The character for turtle, a symbol of longevity, brushed with a sweeping final stroke and joined by a folded green origami turtle.</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -2043,7 +2044,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">花 · Flower</p>
               <p class="piece-desc">The character for flower, its last stroke curling upward like a stem, paired with a folded yellow origami blossom.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card">
@@ -2053,7 +2054,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">花 · Flower</p>
               <p class="piece-desc">A second rendering of 花, with its own brushwork and a folded purple origami blossom.</p>
               <div class="piece-foot"><span class="piece-status">Available</span><a class="piece-buy" href="#contact">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
         </div>
@@ -2066,7 +2067,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">墨絵 · Sumi-e</p>
               <p class="piece-desc">A black dragon coils above a red-robed figure on the water, its scales caught in blue.</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card is-sold">
@@ -2076,7 +2077,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">禅 · Ensō &amp; Bonsai</p>
               <p class="piece-desc">An ensō in black and red encircles a bonsai beneath the character for Zen.</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
           <figure class="piece-card is-sold">
@@ -2086,7 +2087,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
               <p class="piece-spec">武道 · Ensō &amp; Tree</p>
               <p class="piece-desc">A bare ink tree takes root inside a sweeping ensō, paired with 武道, “the martial way.”</p>
               <div class="piece-foot"><span class="piece-status">Unavailable</span><a class="piece-buy" href="#contact" aria-disabled="true" tabindex="-1">Acquire</a></div>
-              <p class="piece-zelle">Secure card checkout via <strong>Stripe</strong>, or pay by <a href="mailto:pure.sky.creations.contact@gmail.com">Zelle</a>.</p>
+              <p class="piece-zelle">Inquire to purchase. Payment by card or Zelle.</p>
             </div>
           </figure>
         </div>
@@ -3080,6 +3081,19 @@ a.dojo-chip:hover{border-color:var(--gold)}
       status.textContent = 'Thank you. Your message has been received, and I will reply as soon as possible.';
       form.reset();
     }, 900);
+  });
+
+  // Acquire: name the piece in the message, without replacing anything the visitor wrote
+  let pieceNote = '';
+  document.addEventListener('click', (e) => {
+    const buy = e.target.closest('.piece-buy[href="#contact"]');
+    if (!buy || buy.getAttribute('aria-disabled') === 'true') return;
+    const title = buy.closest('.piece-card').querySelector('.piece-title').textContent.trim().replace(/\s+/g, ' ');
+    const current = form.message.value.trim();
+    if (current && current !== pieceNote) return;
+    pieceNote = 'I would like to acquire “' + title + '”.';
+    form.message.value = pieceNote;
+    setError('message', '');
   });
 
   // ── Lightbox — click any photo to expand with title + caption ──
