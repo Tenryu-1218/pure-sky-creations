@@ -1,2 +1,9 @@
 [build]
   publish = "pure-sky-creations"
+  # Regenerates the piece cards from site-src/pieces.json, with price and sold
+  # status from Square when SQUARE_ACCESS_TOKEN is set in Netlify's environment.
+  # Without the token it rebuilds the same page that is committed.
+  command = "node scripts/build.mjs"
+
+[build.environment]
+  NODE_VERSION = "22"
