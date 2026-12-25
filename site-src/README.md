@@ -26,6 +26,8 @@ At build time the piece then takes from Square:
   down the same count.
 - **Pending sale**: a hold you set by hand (`"status": "pending"`). Square keeps it on hold while the
   piece is in stock, and marks it sold once it sells.
+  To say why, add a label, such as `"statusLabel": "Currently on display"`. A held piece can't be bought
+  through `/buy/` either. Remove the label and set `"status": "available"` to sell it again.
 
 Sold pieces move to the end of their group, which keeps them on the page as the archive.
 
