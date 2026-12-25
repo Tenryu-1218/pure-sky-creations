@@ -3083,11 +3083,25 @@ a.dojo-chip:hover{border-color:var(--gold)}
     }, 900);
   });
 
+  // Jump to the form and hold it in place while photos above finish loading and push it down
+  function goToForm() {
+    if (location.hash !== '#contact') history.pushState(null, '', '#contact');
+    const align = () => window.scrollTo({ top: form.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 32, behavior: 'instant' });
+    const held = new ResizeObserver(align);
+    const release = () => { held.disconnect(); events.forEach(n => window.removeEventListener(n, release)); };
+    const events = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+    events.forEach(n => window.addEventListener(n, release, { passive: true }));
+    setTimeout(release, 5000);
+    align();
+    held.observe(document.body);
+  }
+
   // Acquire: name the piece in the message, without replacing anything the visitor wrote
   let pieceNote = '';
   document.addEventListener('click', (e) => {
     const buy = e.target.closest('.piece-buy[href="#contact"]');
     if (!buy || buy.getAttribute('aria-disabled') === 'true') return;
+    if (!(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); goToForm(); }
     const title = buy.closest('.piece-card').querySelector('.piece-title').textContent.trim().replace(/\s+/g, ' ');
     const current = form.message.value.trim();
     if (current && current !== pieceNote) return;
