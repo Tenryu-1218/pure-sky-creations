@@ -33,7 +33,8 @@ ID_RE = re.compile(r"""\bid=["']([^"']+)""")
 ANCHOR_RE = re.compile(r"""href=["']#([^"']+)""")
 # Added in this repo, not in the design tool, so a fresh export arrives without them.
 SITE_HOOKS = ('data-netlify="true"', 'src="reviews.js"', 'id="reviewGrid"', 'href="review.html"')
-NON_LOCAL = ("http:", "https:", "mailto:", "tel:", "about:", "data:", "//", "assets/")
+# "/buy/" links are answered by netlify/functions/buy.mjs, not by a file.
+NON_LOCAL = ("/buy/", "http:", "https:", "mailto:", "tel:", "about:", "data:", "//", "assets/")
 
 
 def clean(ref):
