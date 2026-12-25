@@ -1624,7 +1624,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
 </style>
 <link id="gfont-Roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;display=swap">
 </head>
-<body data-mode="warrior">
+<body data-mode="artist">
 
 <!-- ─────────── NAV ─────────── -->
 <header class="nav" id="nav" data-screen-label="Nav">
@@ -2974,7 +2974,7 @@ a.dojo-chip:hover{border-color:var(--gold)}
   const MODES = ['warrior', 'artist', 'engineer'];
   const TITLES = { artist: 'Art Services', warrior: 'About', engineer: 'Engineering Services' };
   function setMode(m) {
-    if (!MODES.includes(m)) m = 'warrior';
+    if (!MODES.includes(m)) m = 'artist';
     document.body.dataset.mode = m;
     document.querySelectorAll('[data-mode-go]').forEach(a => {
       const on = a.dataset.modeGo === m;
@@ -2984,7 +2984,6 @@ a.dojo-chip:hover{border-color:var(--gold)}
     document.title = 'Skyler Đỗ · ' + TITLES[m] + ' · Pure Sky Creations · 青天閣';
     document.querySelectorAll('.nav-links').forEach(l => l.classList.remove('is-open'));
     navToggle.setAttribute('aria-expanded', 'false');
-    try { localStorage.setItem('psc-mode-v2', m); } catch (e) {}
   }
   document.querySelectorAll('[data-mode-go]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
@@ -3004,7 +3003,8 @@ a.dojo-chip:hover{border-color:var(--gold)}
     return !!p;
   }
   window.addEventListener('hashchange', route);
-  if (!route()) { let saved = null; try { saved = localStorage.getItem('psc-mode-v2'); } catch (e) {} setMode(saved || 'warrior'); }
+  // The site always opens on Art unless the link names another tab or section
+  if (!route()) setMode('artist');
 
   const onScroll = () => {
     nav.classList.toggle('is-scrolled', window.scrollY > 8);
