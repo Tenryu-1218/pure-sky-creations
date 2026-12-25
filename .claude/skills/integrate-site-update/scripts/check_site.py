@@ -32,7 +32,8 @@ LOCAL_RE = re.compile(r"""(?:src|href)=["']([^"'#][^"']*)["']""")
 ID_RE = re.compile(r"""\bid=["']([^"']+)""")
 ANCHOR_RE = re.compile(r"""href=["']#([^"']+)""")
 # Added in this repo, not in the design tool, so a fresh export arrives without them.
-SITE_HOOKS = ('data-netlify="true"', 'src="reviews.js"', 'id="reviewGrid"', 'href="review.html"')
+SITE_HOOKS = ('data-netlify="true"', 'src="reviews.js"', 'id="reviewGrid"', 'href="review.html"',
+              'href="commission-policy.html"')
 # "/buy/" links are answered by netlify/functions/buy.mjs, not by a file.
 NON_LOCAL = ("/buy/", "http:", "https:", "mailto:", "tel:", "about:", "data:", "//", "assets/")
 
