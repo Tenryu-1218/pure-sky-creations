@@ -42,7 +42,8 @@ export function zipPage(piece, typed) {
   .err { margin: 0; font-size: 14px; color: var(--error); }
   button { justify-self: start; margin-top: 24px; background: var(--navy); color: var(--gold-pale); border: 1px solid var(--navy); padding: 16px 30px; font-family: var(--font-display); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; cursor: pointer; }
   button:hover { background: var(--navy-deep); }
-  .after { margin: 28px 0 0; font-size: 14px; color: var(--ink-soft); }
+  .after { margin: 14px 0 0; font-size: 14px; color: var(--ink-soft); }
+  form + .after { margin-top: 28px; }
   @media (max-width: 600px) { main { padding-top: 36px; } button { width: 100%; } }
 </style>
 </head>
@@ -55,11 +56,12 @@ export function zipPage(piece, typed) {
   </div>
   <form method="GET" action="/buy/${esc(piece.id)}" novalidate>
     <label for="zip">Shipping ZIP code</label>
-    <p class="help" id="zip-help">Shipping is by USPS and depends on where the piece is going.</p>
+    <p class="help" id="zip-help">USPS shipping, estimated from where the piece is going.</p>
     <input id="zip" name="zip" inputmode="numeric" autocomplete="shipping postal-code" maxlength="10" required autofocus aria-describedby="zip-help${bad ? ' zip-err' : ''}"${bad ? ` aria-invalid="true" value="${esc(typed)}"` : ''} />
     ${bad ? '<p class="err" id="zip-err">Enter a 5-digit US ZIP code.</p>' : ''}
     <button type="submit">Continue to checkout</button>
   </form>
+  <p class="after">The shipping price is an estimate and may change when I mail your piece. If it comes to more, I'll contact you before sending it.</p>
   <p class="after">Square shows the full total before you pay. Outside the US? <a href="/#contact">Write to me</a> for a shipping quote.</p>
 </main>
 </body>

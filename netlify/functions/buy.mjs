@@ -75,7 +75,7 @@ const OURS = 'Website: ';
 // ship is { zip, cents }, or null for a piece with no package set.
 export async function checkoutUrl(piece, ship) {
   const variationId = piece.square.variationId;
-  const fee = ship && { name: `Shipping to ${ship.zip} (USPS)`, charge: { amount: ship.cents, currency: 'USD' } };
+  const fee = ship && { name: `Estimated shipping to ${ship.zip} (USPS)`, charge: { amount: ship.cents, currency: 'USD' } };
   const all = await linksFor(variationId);
   const now = Date.now();
   const open = all.filter((x) => !used(x.order) && x.link.description?.startsWith(OURS));
