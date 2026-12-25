@@ -622,7 +622,8 @@
         "alt": "Masu Box Earrings: three pairs of tiny folded chiyogami masu boxes in blue, purple and gold, and green and black, each pair in a white gift box"
       },
       "status": "available",
-      "priceCents": 4000
+      "priceCents": 4000,
+      "checkoutUrl": "https://square.link/u/KGyVcHlY"
     },
     {
       "id": "crane-earrings",
@@ -663,7 +664,8 @@
         "alt": "Butterfly Earrings: four pairs of folded paper butterflies in red, pink and gold, coral and white, and turquoise, each pair in a white gift box"
       },
       "status": "available",
-      "priceCents": 3000
+      "priceCents": 3000,
+      "checkoutUrl": "https://square.link/u/KR3KzeRg"
     },
     {
       "id": "origami-earrings",

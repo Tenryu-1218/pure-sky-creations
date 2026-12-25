@@ -38,7 +38,7 @@ export function findGrids(html) {
 
 export function parseCards(inner, group) {
   const out = [];
-  const re = /^ {10}<figure class="piece-card([^"]*)">\n([\s\S]*?)\n {10}<\/figure>/gm;
+  const re = /^ {10}<figure class="piece-card([^"]*)"(?: data-piece="[^"]*")?>\n([\s\S]*?)\n {10}<\/figure>/gm;
   let m;
   while ((m = re.exec(inner))) {
     const cls = m[1].trim().split(/\s+/).filter(Boolean);
@@ -90,11 +90,13 @@ export function renderCard(p) {
   }
   const label = p.statusLabel
     || (p.status === 'sold' ? 'Unavailable' : p.status === 'pending' ? 'Pending sale' : p.priceCents != null ? money(p.priceCents) : 'Available');
-  const live = p.status === 'available' && p.checkoutUrl;
-  const href = live ? esc(p.checkoutUrl) : '#contact';
+  // Pieces sold through Square go via /buy/<id>, which checks stock and hands
+  // out an unused checkout link (netlify/functions/buy.mjs).
+  const live = p.status === 'available' && (p.square?.variationId || p.checkoutUrl);
+  const href = !live ? '#contact' : p.square?.variationId ? `/buy/${esc(p.id)}` : esc(p.checkoutUrl);
   const buyAttrs = live ? ' target="_blank" rel="noopener"' : p.status === 'available' ? '' : ' aria-disabled="true" tabindex="-1"';
   const lines = [
-    `${IND}<figure class="${cls.join(' ')}">`,
+    `${IND}<figure class="${cls.join(' ')}"${p.square?.variationId ? ` data-piece="${esc(p.id)}"` : ''}>`,
     media,
     `${i12}<div class="piece-body">`,
     `${i14}<h4 class="piece-title">${p.title}</h4>`,

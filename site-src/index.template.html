@@ -2879,5 +2879,18 @@ if(/\.pdf$/i.test(href)&&window.pdfjsLib){renderPdf(href);return;}
 var pub=location.protocol==='https:'&&!/localhost|127\.0\.0\.1/.test(location.hostname)&&window.top===window;
 if(pub){mode('office');f.src='https://view.officeapps.live.com/op/embed.aspx?src='+encodeURIComponent(new URL(href,location.href).href);}else mode('note','The slide preview loads on the published site.<br />Use Download to open the file here.');});
 document.getElementById('docvClose').addEventListener('click',close);v.addEventListener('click',function(e){if(e.target===v)close();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&v.classList.contains('is-open'))close();});})();</script>
+<script>
+  // /buy/<piece> sends a buyer back here with ?sold=<piece> when Square has none left,
+  // which can happen before the next deploy updates the page.
+  (function () {
+    var id = new URLSearchParams(location.search).get('sold');
+    var card = id && document.querySelector('figure[data-piece="' + CSS.escape(id) + '"]');
+    if (!card) return;
+    card.classList.add('is-sold');
+    var s = card.querySelector('.piece-status'); if (s) s.textContent = 'Unavailable';
+    var b = card.querySelector('.piece-buy'); if (b) { b.setAttribute('aria-disabled', 'true'); b.setAttribute('tabindex', '-1'); b.setAttribute('href', '#contact'); }
+    card.scrollIntoView({ block: 'center' });
+  })();
+</script>
 </body>
 </html>

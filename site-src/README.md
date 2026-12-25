@@ -34,14 +34,28 @@ written in the file (`available`, `pending`, `sold`).
 
 ## Buy links
 
-A piece with `"checkoutUrl": "https://square.link/u/..."` points its Acquire button at that Square
-checkout while it is available. Without one, Acquire goes to the contact form as before.
+For a piece linked to Square, Acquire points at `/buy/<piece-id>`, a Netlify function
+(`netlify/functions/buy.mjs`). On each click it:
+
+1. reads the piece's stock from Square, and sends the buyer back to the piece, marked sold, if none is left;
+2. uses that item's unpaid Square checkout link, if one exists;
+3. otherwise makes the next link and uses that one.
+
+Checkout links made through the Square API take one payment each, so an item with several in stock
+(the origami earrings) gets a fresh link after every sale. Each click handles one piece from start to
+finish. Clicks that arrive together share one link instead of each making their own. Square lets one of
+those buyers pay, and anyone else who clicks again gets the next link.
+
+`checkoutUrl` in `pieces.json` is the fallback: the function sends buyers there if it has no token or
+Square fails. Pieces without a Square link but with a `checkoutUrl` link straight to it. Pieces with
+neither go to the contact form.
 
 ## Square access
 
-The build reads `SQUARE_ACCESS_TOKEN` from the environment (Netlify: Site configuration, Environment
-variables). It needs a production access token from a Square Developer app with `ITEMS_READ` and
-`INVENTORY_READ`. If the token is missing, the build uses the statuses written in `pieces.json`. If
+The build and the buy function both read `SQUARE_ACCESS_TOKEN` from the environment (Netlify: Site
+configuration, Environment variables). Use a production access token from a Square Developer app. The
+build needs `ITEMS_READ` and `INVENTORY_READ`. The buy function also needs `ORDERS_READ`, `ORDERS_WRITE`
+and `PAYMENTS_WRITE`. If the token is missing, the build uses the statuses written in `pieces.json`. If
 Square answers with an error, the build fails and Netlify keeps the last good deploy live.
 
 `pieces.json` also keeps the last price and status read from Square, so a build without the token
