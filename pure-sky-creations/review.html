@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Leave a review · Pure Sky Creations · 青天閣</title>
+<meta name="description" content="Share a few words about your Pure Sky Creations piece." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<style>
+  /* Same tokens as the Art side of index.html */
+  :root {
+    --bg: #FAF6EC; --ink: #20242C; --ink-soft: #4C515C; --line: #CDBF9F;
+    --navy: #1B2A47; --navy-deep: #121A2E;
+    --gold: #A8823C; --gold-ink: #876327; --gold-pale: #E7D6AC;
+    --error: #B33A3A;
+    --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    --font-display: "Cinzel", Georgia, serif;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font-sans); }
+  a { color: var(--gold-ink); }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .diamond { display: inline-block; width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); flex: none; }
+
+  .top { background: var(--navy-deep); }
+  .top a { max-width: 640px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--gold-pale); }
+  .top img { width: 44px; height: 44px; object-fit: contain; background: var(--bg); border-radius: 50%; padding: 3px; }
+  .top .name { display: block; font-family: var(--font-display); font-size: 14px; letter-spacing: .14em; text-transform: uppercase; }
+  .top .zh { font-family: var(--font-serif); font-size: 15px; opacity: .85; }
+
+  main { max-width: 640px; margin: 0 auto; padding: 48px 24px 72px; }
+  h1 { font-family: var(--font-serif); font-weight: 500; font-size: clamp(34px, 7vw, 46px); line-height: 1.12; color: var(--navy); margin: 0 0 14px; text-wrap: balance; }
+  h1:focus { outline: none; }
+  .intro { margin: 0 0 40px; color: var(--ink-soft); }
+
+  form { display: grid; gap: 28px; }
+  .field { display: grid; gap: 6px; }
+  .field label { font-weight: 600; color: var(--navy); }
+  .field .opt { font-weight: 400; color: var(--ink-soft); }
+  .field .help { margin: 0; font-size: 14px; color: var(--ink-soft); }
+  .field input:not([type=file]), .field textarea {
+    width: 100%; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent;
+    padding: 10px 0 12px; font: inherit; color: var(--ink);
+  }
+  .field input:not([type=file]):focus, .field textarea:focus { outline: none; border-bottom: 2px solid var(--gold); padding-bottom: 11px; }
+  .field textarea { min-height: 130px; resize: vertical; }
+  .field input[type=file] { font: inherit; font-size: 15px; max-width: 100%; padding: 6px 0; }
+  .field input[type=file]::file-selector-button { font: inherit; color: var(--navy); background: transparent; border: 1px solid var(--navy); padding: 9px 16px; margin-right: 14px; cursor: pointer; }
+  .check { display: grid; grid-template-columns: 22px 1fr; gap: 4px 12px; align-items: start; }
+  .check input { width: 20px; height: 20px; margin: 3px 0 0; accent-color: var(--navy); }
+  .err { margin: 0; font-size: 14px; color: var(--error); }
+  .check .err { grid-column: 2; }
+  .err:empty { display: none; }
+  .invalid input, .invalid textarea { border-bottom-color: var(--error) !important; }
+  .trap { position: absolute; left: -9999px; }
+
+  button {
+    justify-self: start; display: inline-flex; align-items: center; justify-content: center; gap: 14px;
+    background: var(--navy); color: var(--gold-pale); border: 1px solid var(--navy); padding: 16px 30px;
+    font-family: var(--font-display); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; cursor: pointer;
+  }
+  button:hover { background: var(--navy-deep); }
+  button:disabled { opacity: .55; cursor: not-allowed; }
+  #status { margin: 0; min-height: 24px; }
+  @media (max-width: 600px) { main { padding-top: 36px; } button { width: 100%; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="/#artist">
+    <img src="assets/logo-artist.png" alt="" />
+    <span><span class="name">Pure Sky Creations</span><span class="zh">青天閣 · Skyler Đỗ</span></span>
+  </a>
+</header>
+
+<main>
+  <div id="ask">
+    <h1>How is your piece?</h1>
+    <p class="intro">A few honest words help other people find the studio, and help me make better work. I read every review before it goes on the website.</p>
+
+    <form id="reviewForm" name="review" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <p class="trap" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+
+      <div class="field">
+        <label for="r-name">Your name</label>
+        <p class="help" id="h-name">As you'd like it shown. A first name is fine.</p>
+        <input id="r-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="h-name e-name" />
+        <p class="err" id="e-name"></p>
+      </div>
+
+      <div class="field">
+        <label for="r-piece">What did you buy or commission? <span class="opt">(optional)</span></label>
+        <input id="r-piece" name="piece" type="text" maxlength="120" />
+      </div>
+
+      <div class="field">
+        <label for="r-review">Your review</label>
+        <textarea id="r-review" name="review" maxlength="1500" required aria-describedby="e-review"></textarea>
+        <p class="err" id="e-review"></p>
+      </div>
+
+      <div class="field">
+        <label for="r-photo">A photo of your piece <span class="opt">(optional)</span></label>
+        <input id="r-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="e-photo" />
+        <p class="err" id="e-photo"></p>
+      </div>
+
+      <div class="field">
+        <label for="r-instagram">Link to your Instagram post <span class="opt">(optional)</span></label>
+        <input id="r-instagram" name="instagram" type="text" inputmode="url" autocapitalize="none" maxlength="300" />
+      </div>
+
+      <div class="field">
+        <label for="r-email">Email <span class="opt">(optional)</span></label>
+        <p class="help" id="h-email">Never published. Only used to reach you about this review.</p>
+        <input id="r-email" name="email" type="email" autocomplete="email" maxlength="200" aria-describedby="h-email e-email" />
+        <p class="err" id="e-email"></p>
+      </div>
+
+      <div class="check">
+        <input id="r-knows" name="knows-skyler" type="checkbox" value="yes" />
+        <label for="r-knows">I'm a friend or family member of Skyler. This will be noted beside the review.</label>
+      </div>
+
+      <div class="check">
+        <input id="r-consent" name="consent" type="checkbox" value="yes" required aria-describedby="e-consent" />
+        <label for="r-consent">Pure Sky Creations may show my name, my words, and any photo or Instagram post I've shared here on its website.</label>
+        <p class="err" id="e-consent"></p>
+      </div>
+
+      <button type="submit"><span class="diamond" aria-hidden="true"></span>Send review</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+
+  <div id="thanks" hidden>
+    <h1 tabindex="-1">Thank you.</h1>
+    <p class="intro">Your review has reached the studio. Once I've read it, it may appear on the website.</p>
+    <p><a href="/#artist">See the studio's work</a></p>
+  </div>
+</main>
+
+<script>
+(() => {
+  const form = document.getElementById('reviewForm');
+  const status = document.getElementById('status');
+  const button = form.querySelector('button');
+  const field = (n) => form.elements[n];
+  const MAX_BYTES = 7 * 1024 * 1024; // Netlify refuses requests over 8 MB
+  const MAX_EDGE = 2000;
+
+  const checks = {
+    name: () => field('name').value.trim() ? '' : 'Please enter a name.',
+    review: () => field('review').value.trim().length >= 4 ? '' : 'Please write a few words.',
+    email: () => { const v = field('email').value.trim(); return !v || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'Please check this email address, or leave it blank.'; },
+    consent: () => field('consent').checked ? '' : 'Please tick this so the review can be published.'
+  };
+  function setError(name, msg) {
+    document.getElementById('e-' + name).textContent = msg;
+    field(name).setAttribute('aria-invalid', msg ? 'true' : 'false');
+    field(name).parentElement.classList.toggle('invalid', !!msg);
+  }
+  for (const n of Object.keys(checks)) field(n).addEventListener('input', () => setError(n, ''));
+  field('photo').addEventListener('change', () => setError('photo', ''));
+
+  // Phone photos are often too large to send. Redrawing one as a smaller JPEG
+  // also drops its location data.
+  async function shrink(file) {
+    try {
+      const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
+      const scale = Math.min(1, MAX_EDGE / Math.max(bmp.width, bmp.height));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(bmp.width * scale);
+      canvas.height = Math.round(bmp.height * scale);
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(bmp, 0, 0, canvas.width, canvas.height);
+      const blob = await new Promise((done) => canvas.toBlob(done, 'image/jpeg', 0.86));
+      return blob && new File([blob], 'review-photo.jpg', { type: 'image/jpeg' });
+    } catch (err) {
+      return null;
+    }
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.textContent = '';
+    const bad = Object.keys(checks).filter((n) => { const m = checks[n](); setError(n, m); return m; });
+    if (bad.length) { field(bad[0]).focus(); return; }
+
+    button.disabled = true;
+    status.textContent = 'Sending…';
+    const data = new FormData(form);
+    data.set('form-name', 'review');
+    const photo = field('photo').files[0];
+    if (photo) {
+      const small = await shrink(photo);
+      if (!small || small.size > MAX_BYTES) {
+        button.disabled = false;
+        status.textContent = '';
+        setError('photo', 'This photo could not be read. Please choose a JPEG or PNG, or send the review without it.');
+        field('photo').focus();
+        return;
+      }
+      data.set('photo', small);
+    } else {
+      data.delete('photo');
+    }
+
+    try {
+      const res = await fetch('/', { method: 'POST', body: data });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      document.getElementById('ask').hidden = true;
+      const thanks = document.getElementById('thanks');
+      thanks.hidden = false;
+      thanks.querySelector('h1').focus();
+      window.scrollTo(0, 0);
+    } catch (err) {
+      status.textContent = 'Your review could not be sent. Please try again, or email it to ';
+      const mail = document.createElement('a');
+      mail.href = 'mailto:pure.sky.creations.contact@gmail.com';
+      mail.textContent = 'pure.sky.creations.contact@gmail.com';
+      status.append(mail, '.');
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>
