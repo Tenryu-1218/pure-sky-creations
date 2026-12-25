@@ -14,9 +14,10 @@ const tplPath = path.join(root, 'site-src/index.template.html');
 
 const html = fs.readFileSync(src, 'utf8');
 const grids = findGrids(html);
-const old = fs.existsSync(dataPath) ? JSON.parse(fs.readFileSync(dataPath, 'utf8')).pieces : [];
+const prevData = fs.existsSync(dataPath) ? JSON.parse(fs.readFileSync(dataPath, 'utf8')) : {};
+const old = prevData.pieces || [];
 const keep = new Map(old.map((p) => [p.id, p]));
-const KEEP = ['square', 'checkoutUrl', 'checkoutVia', 'note'];
+const KEEP = ['square', 'priceCents', 'checkoutUrl', 'checkoutVia', 'note'];
 
 const pieces = [];
 let tpl = html;
@@ -37,6 +38,7 @@ const dropped = old.filter((p) => !ids.has(p.id)).map((p) => p.id);
 
 fs.mkdirSync(path.dirname(dataPath), { recursive: true });
 fs.writeFileSync(tplPath, tpl);
-fs.writeFileSync(dataPath, JSON.stringify({ pieces }, null, 2) + '\n');
+// Keep top-level settings such as square.locationId.
+fs.writeFileSync(dataPath, JSON.stringify({ ...prevData, pieces }, null, 2) + '\n');
 console.log(`Extracted ${pieces.length} pieces in ${grids.length} groups from ${path.relative(root, src)}`);
 if (dropped.length) console.log(`No longer on the page: ${dropped.join(', ')}`);

@@ -67,7 +67,8 @@ export function parseCards(inner, group) {
     const status = (body.match(/<span class="piece-status">(.*?)<\/span>/) || [])[1];
     p.status = cls.includes('is-sold') ? 'sold' : cls.includes('is-pending') ? 'pending' : 'available';
     const defaults = { sold: 'Unavailable', pending: 'Pending sale', available: 'Available' };
-    if (status !== defaults[p.status]) p.statusLabel = status;
+    // A price is written by the build from Square or priceCents, so it is not a label.
+    if (status !== defaults[p.status] && !/^\$[\d,]+(\.\d\d)?$/.test(status)) p.statusLabel = status;
     const extra = cls.filter((c) => !['is-sold', 'is-pending'].includes(c));
     if (extra.length) p.classes = extra;
     out.push(p);
