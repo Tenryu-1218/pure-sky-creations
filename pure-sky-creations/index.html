@@ -48,7 +48,7 @@
 
   *,*::before,*::after { box-sizing: border-box; }
 
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html { -webkit-text-size-adjust: 100%; }
 
   body {
     margin: 0;
@@ -1431,7 +1431,7 @@ body:not([data-mode="artist"]) [data-for="artist"],body:not([data-mode="warrior"
 .nav{background:color-mix(in srgb,var(--bg) 86%,transparent)}
 .nav-sub{background:color-mix(in srgb,var(--bg) 97%,transparent)}
 .nav-mark img{width:52px!important;height:52px!important;object-fit:contain}.hero-emblem img{filter:drop-shadow(0 12px 28px rgba(0,0,0,.12))}.hero-emblem::before{display:none}
-section,.practice[id],.subsection,.seki,#exchanges,.exp-item[id],#ma-disciplines,#ma-gallery,.commission-group[id]{scroll-margin-top:136px}
+section,.practice[id],.subsection,.seki,#exchanges,.exp-item[id],#ma-disciplines,#ma-gallery,.commission-group[id],.commission-group-label[id],.sub-group[id],#forging{scroll-margin-top:136px}#top{scroll-margin-top:200px}.form{scroll-margin-top:154px}
 .practice-head{top:140px}
 .mode-ribbon{background:var(--navy-deep);border-bottom:1px solid color-mix(in srgb,var(--gold) 45%,transparent)}
 .mode-inner{max-width:var(--max);margin:0 auto;padding:0 var(--gutter);display:flex;justify-content:center;gap:clamp(18px,6vw,72px)}
@@ -2256,42 +2256,42 @@ a.dojo-chip:hover{border-color:var(--gold)}
       <div class="seki" id="photo-places">
         <p class="seki-jp"><span class="diamond" aria-hidden="true"></span>風景 · Places</p>
         <div class="ph-places">
-          <figure class="ph"><img src="assets/photography/dsc00550.jpg" alt="The Acropolis propylaea and Temple of Athena Nike floodlit against a black night sky, Athens" loading="lazy" /><figcaption>Acropolis by night · Athens</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc02376.jpg" alt="White cliffside villas above a deep blue caldera dotted with small boats, Santorini" loading="lazy" /><figcaption>Caldera · Santorini</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc01735.jpg" alt="A towering sea-carved rock arch over glittering turquoise water, two swimmers in red life vests on a ledge" loading="lazy" /><figcaption>Kleftiko · Milos</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc04733.jpg" alt="Pink and violet streaked clouds at dusk mirrored in a still lake lined with silhouetted trees and houses" loading="lazy" /><figcaption>Lakeside dusk · Michigan</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc01169.jpg" alt="A family standing on a sandstone ledge above the white volcanic canyons of Sarakiniko, the Aegean behind" loading="lazy" /><figcaption>Sarakiniko · Milos</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc02597.jpg" alt="Late sun over a long curving beach, wind-whipped surf rolling in under a clear blue sky" loading="lazy" /><figcaption>Aegean shoreline</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc04117.jpg" alt="City lights spreading across the dark ground seen from an airplane window at night" loading="lazy" /><figcaption>City lights from above</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc06391.jpg" alt="A weathered wooden arched footbridge over a still pond, sunlit willows and green lawn reflected in the water" loading="lazy" /><figcaption>Footbridge in autumn light</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc00550.jpg" width="1800" height="1200" alt="The Acropolis propylaea and Temple of Athena Nike floodlit against a black night sky, Athens" loading="lazy" /><figcaption>Acropolis by night · Athens</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc02376.jpg" width="1800" height="1200" alt="White cliffside villas above a deep blue caldera dotted with small boats, Santorini" loading="lazy" /><figcaption>Caldera · Santorini</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc01735.jpg" width="1800" height="1200" alt="A towering sea-carved rock arch over glittering turquoise water, two swimmers in red life vests on a ledge" loading="lazy" /><figcaption>Kleftiko · Milos</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc04733.jpg" width="1800" height="1200" alt="Pink and violet streaked clouds at dusk mirrored in a still lake lined with silhouetted trees and houses" loading="lazy" /><figcaption>Lakeside dusk · Michigan</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc01169.jpg" width="1800" height="1200" alt="A family standing on a sandstone ledge above the white volcanic canyons of Sarakiniko, the Aegean behind" loading="lazy" /><figcaption>Sarakiniko · Milos</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc02597.jpg" width="1800" height="1200" alt="Late sun over a long curving beach, wind-whipped surf rolling in under a clear blue sky" loading="lazy" /><figcaption>Aegean shoreline</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc04117.jpg" width="1800" height="1200" alt="City lights spreading across the dark ground seen from an airplane window at night" loading="lazy" /><figcaption>City lights from above</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc06391.jpg" width="1800" height="1200" alt="A weathered wooden arched footbridge over a still pond, sunlit willows and green lawn reflected in the water" loading="lazy" /><figcaption>Footbridge in autumn light</figcaption></figure>
         </div>
       </div>
       <div class="seki" id="photo-portraits">
         <p class="seki-jp"><span class="diamond" aria-hidden="true"></span>肖像 · Portraits</p>
         <div class="ph-portraits">
-          <figure class="ph"><img src="assets/photography/dsc05084.jpg" alt="A woman kneeling on a shaded forest path beneath a canopy of green leaves, a river glinting behind" loading="lazy" /><figcaption>Forest path</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05036.jpg" alt="Portrait of a man in tinted glasses and an olive tee beside a sunlit river" loading="lazy" /><figcaption>Riverside</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05151.jpg" alt="A woman in glasses reaching toward sunlit leaves and red berries in dark woodland" loading="lazy" /><figcaption>In the undergrowth</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05206.jpg" alt="A woman shading her eyes on a pebbled riverbank under tall trees" loading="lazy" /><figcaption>Riverbank</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05200.jpg" alt="A man crouching thoughtfully on a gravel riverbank beneath an arch of trees" loading="lazy" /><figcaption>Under the canopy</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05212.jpg" alt="A woman seen from behind, kneeling at the water's edge with a large scrunchie in her hair" loading="lazy" /><figcaption>At the water's edge</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc04751.jpg" alt="A man in black seated on a brick wall at dusk holding a red cup, tall pines behind" loading="lazy" /><figcaption>Blue hour</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc04935.jpg" alt="A figure in near-total darkness, the glowing ember at his fingertips the only light" loading="lazy" /><figcaption>Ember</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05553.jpg" alt="A figure in an olive shirt leaning against a dark wall beneath a harsh overhead light, city towers glowing behind" loading="lazy" /><figcaption>Underpass light</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05559.jpg" alt="A woman in a striped sweater draped over a bearded man in plaid at a riverfront railing, city lights across the water" loading="lazy" /><figcaption>Riverfront, after dark</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05566.jpg" alt="A figure seated on granite steps at night, face tilted up into a single pool of light beside a steel handrail" loading="lazy" /><figcaption>Looking up</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05583.jpg" alt="A figure seen from behind, sitting on the riverwalk facing a lit skyline across the water, a long shadow cast forward" loading="lazy" /><figcaption>Across the river</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05006.jpg" alt="A man in sunglasses holding a jug of cider before the Yates Cider Mill sign, pumpkins at his feet" loading="lazy" /><figcaption>Yates Cider Mill · Rochester Hills</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc06143.jpg" alt="A tabby cat perched atop a dark green cat tree against a black backdrop, eyes closed and chin lifted toward the light" loading="lazy" /><figcaption>On high</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc04549.jpg" alt="A wide-eyed tabby cat curled on a black office chair, peering out beneath the armrest" loading="lazy" /><figcaption>The chair is taken</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc05416.jpg" alt="A tabby cat burrowed into a nest of a grey hoodie and white towels, peering out with heavy-lidded eyes" loading="lazy" /><figcaption>Laundry day</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05084.jpg" width="1200" height="1800" alt="A woman kneeling on a shaded forest path beneath a canopy of green leaves, a river glinting behind" loading="lazy" /><figcaption>Forest path</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05036.jpg" width="1800" height="1200" alt="Portrait of a man in tinted glasses and an olive tee beside a sunlit river" loading="lazy" /><figcaption>Riverside</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05151.jpg" width="1800" height="1200" alt="A woman in glasses reaching toward sunlit leaves and red berries in dark woodland" loading="lazy" /><figcaption>In the undergrowth</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05206.jpg" width="1800" height="1200" alt="A woman shading her eyes on a pebbled riverbank under tall trees" loading="lazy" /><figcaption>Riverbank</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05200.jpg" width="1800" height="1200" alt="A man crouching thoughtfully on a gravel riverbank beneath an arch of trees" loading="lazy" /><figcaption>Under the canopy</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05212.jpg" width="1200" height="1800" alt="A woman seen from behind, kneeling at the water's edge with a large scrunchie in her hair" loading="lazy" /><figcaption>At the water's edge</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc04751.jpg" width="1200" height="1800" alt="A man in black seated on a brick wall at dusk holding a red cup, tall pines behind" loading="lazy" /><figcaption>Blue hour</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc04935.jpg" width="1800" height="1200" alt="A figure in near-total darkness, the glowing ember at his fingertips the only light" loading="lazy" /><figcaption>Ember</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05553.jpg" width="1200" height="1800" alt="A figure in an olive shirt leaning against a dark wall beneath a harsh overhead light, city towers glowing behind" loading="lazy" /><figcaption>Underpass light</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05559.jpg" width="1200" height="1800" alt="A woman in a striped sweater draped over a bearded man in plaid at a riverfront railing, city lights across the water" loading="lazy" /><figcaption>Riverfront, after dark</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05566.jpg" width="1200" height="1800" alt="A figure seated on granite steps at night, face tilted up into a single pool of light beside a steel handrail" loading="lazy" /><figcaption>Looking up</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05583.jpg" width="1800" height="1200" alt="A figure seen from behind, sitting on the riverwalk facing a lit skyline across the water, a long shadow cast forward" loading="lazy" /><figcaption>Across the river</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05006.jpg" width="1800" height="1200" alt="A man in sunglasses holding a jug of cider before the Yates Cider Mill sign, pumpkins at his feet" loading="lazy" /><figcaption>Yates Cider Mill · Rochester Hills</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc06143.jpg" width="1200" height="1800" alt="A tabby cat perched atop a dark green cat tree against a black backdrop, eyes closed and chin lifted toward the light" loading="lazy" /><figcaption>On high</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc04549.jpg" width="1800" height="1200" alt="A wide-eyed tabby cat curled on a black office chair, peering out beneath the armrest" loading="lazy" /><figcaption>The chair is taken</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc05416.jpg" width="1800" height="1200" alt="A tabby cat burrowed into a nest of a grey hoodie and white towels, peering out with heavy-lidded eyes" loading="lazy" /><figcaption>Laundry day</figcaption></figure>
         </div>
       </div>
       <div class="seki" id="photo-product">
         <p class="seki-jp"><span class="diamond" aria-hidden="true"></span>静物 · Product</p>
         <div class="ph-product">
-          <figure class="ph"><img src="assets/photography/dsc03674.jpg" alt="Three bottles of Authentic Cretan extra virgin olive oil glowing gold in backlight on a wooden table" loading="lazy" /><figcaption>Authentic Cretan olive oil</figcaption></figure>
-          <figure class="ph"><img src="assets/photography/dsc04979.jpg" alt="A jug of Yates apple cider beside a crumb-topped apple pie and a sugared cider donut on a wooden picnic table" loading="lazy" /><figcaption>Yates Cider Mill · Cider &amp; pie</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc03674.jpg" width="1200" height="1800" alt="Three bottles of Authentic Cretan extra virgin olive oil glowing gold in backlight on a wooden table" loading="lazy" /><figcaption>Authentic Cretan olive oil</figcaption></figure>
+          <figure class="ph"><img src="assets/photography/dsc04979.jpg" width="1200" height="1800" alt="A jug of Yates apple cider beside a crumb-topped apple pie and a sugared cider donut on a wooden picnic table" loading="lazy" /><figcaption>Yates Cider Mill · Cider &amp; pie</figcaption></figure>
           <div class="ph-product-copy">
             <h3 class="exp-title">Objects in their best light</h3>
             <p class="exp-desc">Natural light, careful staging, and attention to material, whether glass, metal, stone, or cloth. Suited to makers, small brands, and listings that need the product to speak for itself.</p>
@@ -3016,13 +3016,43 @@ a.dojo-chip:hover{border-color:var(--gold)}
     const p = el && el.closest('[data-panel]');
     if (p && p.dataset.panel !== document.body.dataset.mode) {
       setMode(p.dataset.panel);
-      requestAnimationFrame(() => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 130));
+      requestAnimationFrame(() => holdAt(el));
     }
     return !!p;
   }
+  // Bring a section to the top and keep it there while photos above it finish loading,
+  // until the visitor scrolls, taps or types.
+  let release = () => {};
+  function holdAt(el) {
+    release();
+    const align = () => el.scrollIntoView({ behavior: 'instant', block: 'start' });
+    const watch = new ResizeObserver(align);
+    const events = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+    const timer = setTimeout(() => release(), 5000);
+    release = () => {
+      watch.disconnect();
+      clearTimeout(timer);
+      events.forEach(n => window.removeEventListener(n, release));
+      release = () => {};
+    };
+    events.forEach(n => window.addEventListener(n, release, { passive: true }));
+    align();
+    watch.observe(document.body);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]:not(.piece-buy)');
+    if (!a || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const el = document.getElementById(a.getAttribute('href').slice(1));
+    // Other tabs are opened by route(), once the address changes.
+    if (el && el.offsetParent) setTimeout(() => holdAt(el));
+  });
   window.addEventListener('hashchange', route);
   // The site always opens on Art unless the link names another tab or section
   if (!route()) setMode('artist');
+  // Opened from a link to a section: hold there too. Reloads and sold pieces keep their own position.
+  const arrival = performance.getEntriesByType('navigation')[0];
+  const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (target && target.offsetParent && (!arrival || arrival.type === 'navigate') && !new URLSearchParams(location.search).has('sold')) holdAt(target);
 
   const onScroll = () => {
     nav.classList.toggle('is-scrolled', window.scrollY > 8);
@@ -3117,25 +3147,16 @@ a.dojo-chip:hover{border-color:var(--gold)}
     }
   });
 
-  // Jump to the form and hold it in place while photos above finish loading and push it down
-  function goToForm() {
-    if (location.hash !== '#contact') history.pushState(null, '', '#contact');
-    const align = () => window.scrollTo({ top: form.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 32, behavior: 'instant' });
-    const held = new ResizeObserver(align);
-    const release = () => { held.disconnect(); events.forEach(n => window.removeEventListener(n, release)); };
-    const events = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
-    events.forEach(n => window.addEventListener(n, release, { passive: true }));
-    setTimeout(release, 5000);
-    align();
-    held.observe(document.body);
-  }
-
   // Acquire: name the piece in the message, without replacing anything the visitor wrote
   let pieceNote = '';
   document.addEventListener('click', (e) => {
     const buy = e.target.closest('.piece-buy[href="#contact"]');
     if (!buy || buy.getAttribute('aria-disabled') === 'true') return;
-    if (!(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); goToForm(); }
+    if (!(e.ctrlKey || e.metaKey || e.shiftKey)) {
+      e.preventDefault();
+      if (location.hash !== '#contact') history.pushState(null, '', '#contact');
+      holdAt(form);
+    }
     const title = buy.closest('.piece-card').querySelector('.piece-title').textContent.trim().replace(/\s+/g, ' ');
     const current = form.message.value.trim();
     if (current && current !== pieceNote) return;
